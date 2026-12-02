@@ -1,6 +1,6 @@
 {
   "regime": "BULL",
-  "confidence": 0.9848,
+  "confidence": 0.9846,
   "regime_history": [
     "SIDEWAYS",
     "SIDEWAYS",
@@ -66,17 +66,17 @@
   "personality_override": "AGGRESSIVE",
   "sizing_multiplier": 1.3,
   "state_probs": {
-    "BEAR": 0.0152,
+    "BEAR": 0.0154,
     "SIDEWAYS": 0.0,
-    "BULL": 0.9848
+    "BULL": 0.9846
   },
   "state_means": {
-    "BEAR": -0.7636,
-    "SIDEWAYS": -0.0939,
-    "BULL": 0.7074
+    "BEAR": -0.7612,
+    "SIDEWAYS": -0.0822,
+    "BULL": 0.7129
   },
   "transition_active": true,
   "lookback_days": 252,
-  "observations": 250,
-  "timestamp": "2026-11-30 13:31:46 UTC"
+  "observations": 249,
+  "timestamp": "2026-12-01 21:01:23 UTC"
 }
