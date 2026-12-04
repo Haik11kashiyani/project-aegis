@@ -1,18 +1,13 @@
 {
   "stocks": {
     "TATASTEEL.NS": {
-      "overall": "neutral",
-      "positive": 3,
-      "negative": 2,
+      "overall": "positive",
+      "positive": 4,
+      "negative": 1,
       "neutral": 10,
       "total": 15,
-      "avg_score": 0.0667,
+      "avg_score": 0.2,
       "details": [
-        {
-          "text": "Stocks to Watch Today: Tata Steel, APL Apollo Tubes, Hero MotoCorp and More on 2 December 2026 - Kotak Neo",
-          "label": "neutral",
-          "score": 0.5
-        },
         {
           "text": "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters",
           "label": "positive",
@@ -24,12 +19,22 @@
           "score": 0.5
         },
         {
-          "text": "Stocks to Watch Today: Tata Steel, APL Apollo, PhysicsWallah, DCB Bank, Welspun Corp, Meesho, Paytm,... - Moneycontrol.com",
-          "label": "negative",
+          "text": "Investors give a thumbs down to Tata Steel-APL Apollo $1.67 billion deal, plunging shares - CNBC",
+          "label": "positive",
           "score": 1.0
         },
         {
+          "text": "Tata Steel Share Price Rises 2.15%: India Operations, Q2 Results and Brokerage Outlook - India Infoline",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
           "text": "Tata Steel Share Price: Stock falls nearly 2% on EU Anti-Dumping Duty - BusinessLine",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard",
           "label": "neutral",
           "score": 0.5
         },
@@ -39,47 +44,42 @@
           "score": 0.5
         },
         {
-          "text": "JSW Steel, Tata Steel Shares in Focus as EU Imposes 9.5% Duty on Indian Steel Exports From November 17 - Kotak Neo",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
           "text": "Tata Steel shares gain 2% as brokerages see stronger India earnings, flag risks in Europe - Moneycontrol.com",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "Stocks to Watch today: HDFC Bank, Coal India, Tata Steel, Sobha, BoB, Nykaa - Business Standard",
+          "text": "Tata Group Stocks Under Rs 1000: Tata Steel, Tata Power, Indian Hotels and Tata Technologies - Univest",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Tata Steel expects UK break-even in Q4FY27, India gains in H2 - scanx.trade",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "India's Tata Steel to take control of APL Apollo in deal worth up to $3.47 billion - Reuters",
+          "label": "positive",
+          "score": 1.0
+        },
+        {
+          "text": "Stocks to watch, Nov 17: BSE, Tata Steel, JSW Steel, Urban Co, Adani Green, Happy Forgings, Adani Enterprises - Upstox",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "Tata Steel, L&T, JSW Steel: Why these stocks fell up to 8% today - India Today",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stocks to Watch Today: SBI, TCS, Tata Steel, Iware Supplychain, NLC India, Graphite India, TVS Motor,... - Moneycontrol.com",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "APL Apollo zooms 5% as Tata Steel revises deal; what's driving the stock? - Business Standard",
+          "text": "APL Apollo tanks 22% on Tata Steel deal: Why analysts see near-term pain - Business Standard",
           "label": "positive",
           "score": 1.0
         },
         {
-          "text": "India's Tata Steel scraps asset sale plan to APL Apollo after investor backlash - Reuters",
+          "text": "Stocks to Watch Today: Tata Steel, Data Patterns, Voltas, Aster DM, GE Shipping, Gland Pharma, Finolex... - Moneycontrol.com",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "John Cockerill India shares rally over 4% after Tata Steel contract win - Upstox",
-          "label": "positive",
-          "score": 1.0
-        },
-        {
-          "text": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC - Business Standard",
+          "text": "Tata Steel eyes 50 MT capacity, to direct 75% capex to India: TV Narendran - Business Standard",
           "label": "neutral",
           "score": 0.5
         }
@@ -90,34 +90,39 @@
     },
     "SBIN.NS": {
       "overall": "negative",
-      "positive": 0,
-      "negative": 10,
-      "neutral": 5,
+      "positive": 1,
+      "negative": 8,
+      "neutral": 6,
       "total": 15,
-      "avg_score": -0.6667,
+      "avg_score": -0.4667,
       "details": [
         {
-          "text": "State Bank of India (SBIN.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "text": "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "SBI Share Price - Live NSE: SBIN Stock Price & Chart - Upstox",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "SBIN Share Price Today - State Bank of India on NSE/BSE - scanx.trade",
+          "text": "State Bank Of India (NSEI:SBIN) Stock Could Be 28% Overvalued On Excess Returns - Simply Wall St",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "SBIN Outlook for the Week (November 30, 2026 \u2013 December 04, 2026) - Equitypandit",
+          "text": "SBI trades firm in down market, stock up 16% in Nov; brokerages stay upbeat - Business Standard",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "State Bank of India (NSEI:SBIN) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "text": "Is SBI stock a good buy after today's 7% decline? Here's a stop-loss for short-term traders - TradingView",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "State Bank of India shares soar nearly 4% following Q1 results; check net profit, NII and key highlights - Upstox",
+          "label": "negative",
+          "score": 1.0
+        },
+        {
+          "text": "NSE IPO effect: SBI, NIACL, GIC Re, Bank of Baroda, IFCI in focus as SEBI clears NSE's \u20b930,000 crore IPO - Kotak Neo",
           "label": "negative",
           "score": 1.0
         },
@@ -127,49 +132,44 @@
           "score": 0.5
         },
         {
-          "text": "SBI share price outlook: Brokerages bullish post Q2 results on margins, asset quality, but flag one-off... - Moneycontrol.com",
+          "text": "SBI, Axis, Kotak Mahindra rise up to 3%: Read why banking stocks are gaining today - India Infoline",
+          "label": "negative",
+          "score": 1.0
+        },
+        {
+          "text": "SBI Q2 FY27 Results Tuesday: Can the Bank Beat a Record Rs 21,121 Crore Profit? - NiftyTrader",
+          "label": "negative",
+          "score": 1.0
+        },
+        {
+          "text": "SBI Defence ETF Fund of Fund opens today: 5 stocks account for over 53% of its portfolio. Should investors subscribe? - Livemint",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "State Bank of India (NSEI:SBIN) Stock Price - Simply Wall St",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "State Bank of India Share Price - Live NSE/BSE Updates - ICICI Direct",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBI Share Price Today - State Bank of India Stock Price Live NSE/BSE - HDFC Sky",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "State Bank Of India Share Price Today | SBI Live NSE/BSE - Value Research",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBIN Stock Price and Chart \u2014 NSE:SBIN - TradingView",
+          "text": "SBI stock rating: Jefferies bullish, eyes loan repricing for NIM stability; check target price, upside - Moneycontrol.com",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "State Bank of India Stock (SBIN) - Quote NSE India S.E. - marketscreener.com",
+          "text": "SBI Q2 Results: Net Profit Rises 14.28% to \u20b923,038 Crore - HDFC Sky",
+          "label": "positive",
+          "score": 1.0
+        },
+        {
+          "text": "State Bank Of India Share Price gains 3.13% on strong open - Univest",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "State Bank of India Stock Price: St Bk of India Share Price Today - India Infoline",
+          "text": "PSU Bank index nears record high; SBI, PNB, BoI rally up 27% in November - Business Standard",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "SBIN Share Price Today - SBI Share Price, State Bank of India Stock Analysis - Equitypandit",
-          "label": "negative",
-          "score": 1.0
+          "text": "SBIN Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+          "label": "neutral",
+          "score": 0.5
         }
       ],
       "method": "keyword",
@@ -205,17 +205,12 @@
           "score": 0.5
         },
         {
-          "text": "Reliance Share Price Hits 52-Week Low Below \u20b91,200: Why RIL Stock Is Falling - Kotak Neo",
+          "text": "Reliance shares fall: What investors should watch now? - Kotak Neo",
           "label": "neutral",
           "score": 0.5
         },
         {
           "text": "RELIANCE INDUSTRIES LIMITED (RIGD) Equity Price and Quote - London Stock Exchange",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance shares fall: What investors should watch now? - Kotak Neo",
           "label": "neutral",
           "score": 0.5
         },
@@ -250,6 +245,11 @@
           "score": 0.5
         },
         {
+          "text": "Reliance leads partial recovery in Indian stocks from budget day selloff - Reuters",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
           "text": "Reliance Industries Limited (RELIANCE.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "label": "neutral",
           "score": 0.5
@@ -265,13 +265,13 @@
       "headline_count": 15
     }
   },
-  "market_sentiment": -0.2222,
-  "market_label": "BEARISH",
+  "market_sentiment": -0.1111,
+  "market_label": "NEUTRAL",
   "total_headlines": 45,
-  "positive": 3,
-  "negative": 13,
-  "neutral": 29,
+  "positive": 5,
+  "negative": 10,
+  "neutral": 30,
   "finbert_available": false,
   "method": "keyword",
-  "timestamp": "2026-12-03 07:39:13 IST"
+  "timestamp": "2026-12-04 09:45:20 IST"
 }

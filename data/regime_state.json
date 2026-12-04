@@ -1,15 +1,12 @@
 {
-  "regime": "BEAR",
-  "confidence": 0.7929,
+  "regime": "SIDEWAYS",
+  "confidence": 0.63,
   "regime_history": [
     "SIDEWAYS",
     "SIDEWAYS",
     "SIDEWAYS",
     "SIDEWAYS",
     "SIDEWAYS",
-    "SIDEWAYS",
-    "SIDEWAYS",
-    "SIDEWAYS",
     "BEAR",
     "SIDEWAYS",
     "SIDEWAYS",
@@ -61,22 +58,25 @@
     "BULL",
     "BEAR",
     "BULL",
-    "BEAR"
+    "BEAR",
+    "BEAR",
+    "SIDEWAYS",
+    "SIDEWAYS"
   ],
-  "personality_override": "CONSERVATIVE",
-  "sizing_multiplier": 0.5,
+  "personality_override": null,
+  "sizing_multiplier": 0.85,
   "state_probs": {
-    "BEAR": 0.7929,
-    "SIDEWAYS": 0.0441,
-    "BULL": 0.1629
+    "BEAR": 0.197,
+    "SIDEWAYS": 0.63,
+    "BULL": 0.173
   },
   "state_means": {
-    "BEAR": -0.7794,
-    "SIDEWAYS": -0.078,
-    "BULL": 0.7196
+    "BEAR": -0.7878,
+    "SIDEWAYS": -0.0959,
+    "BULL": 0.6862
   },
   "transition_active": true,
   "lookback_days": 252,
-  "observations": 249,
-  "timestamp": "2026-12-03 02:09:11 UTC"
+  "observations": 250,
+  "timestamp": "2026-12-04 04:15:18 UTC"
 }
