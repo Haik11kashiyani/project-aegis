@@ -2,34 +2,34 @@
   {
     "symbol": "TATASTEEL.NS",
     "rf_params": {
-      "n_estimators": 200,
-      "max_depth": 10,
-      "min_samples_split": 50
+      "n_estimators": 300,
+      "max_depth": 15,
+      "min_samples_split": 60
     },
-    "rf_precision": 0.2281,
+    "rf_precision": 0.3333,
     "xgb_params": {
       "n_estimators": 300,
       "max_depth": 7,
       "learning_rate": 0.02,
       "subsample": 0.75
     },
-    "xgb_precision": 0.7164
+    "xgb_precision": 0.6944
   },
   {
     "symbol": "SBIN.NS",
     "rf_params": {
-      "n_estimators": 300,
-      "max_depth": 15,
-      "min_samples_split": 60
+      "n_estimators": 150,
+      "max_depth": 8,
+      "min_samples_split": 30
     },
-    "rf_precision": 0.1905,
+    "rf_precision": 0.1833,
     "xgb_params": {
       "n_estimators": 200,
       "max_depth": 4,
       "learning_rate": 0.08,
       "subsample": 0.9
     },
-    "xgb_precision": 0.5797
+    "xgb_precision": 0.5871
   },
   {
     "symbol": "RELIANCE.NS",
@@ -38,14 +38,14 @@
       "max_depth": 8,
       "min_samples_split": 80
     },
-    "rf_precision": 0.4667,
+    "rf_precision": 0.4615,
     "xgb_params": {
-      "n_estimators": 200,
+      "n_estimators": 150,
       "max_depth": 4,
-      "learning_rate": 0.08,
-      "subsample": 0.9
+      "learning_rate": 0.03,
+      "subsample": 0.7
     },
-    "xgb_precision": 0.5598
+    "xgb_precision": 0.6939
   },
   {
     "symbol": "HDFCBANK.NS",
@@ -61,7 +61,7 @@
       "learning_rate": 0.03,
       "subsample": 0.7
     },
-    "xgb_precision": 0.8145
+    "xgb_precision": 0.8198
   },
   {
     "symbol": "ICICIBANK.NS",
@@ -70,46 +70,46 @@
       "max_depth": 8,
       "min_samples_split": 30
     },
-    "rf_precision": 0.4916,
+    "rf_precision": 0.5172,
     "xgb_params": {
       "n_estimators": 150,
       "max_depth": 4,
       "learning_rate": 0.03,
       "subsample": 0.7
     },
-    "xgb_precision": 0.5446
+    "xgb_precision": 0.6491
   },
   {
     "symbol": "NTPC.NS",
     "rf_params": {
-      "n_estimators": 200,
-      "max_depth": 8,
-      "min_samples_split": 80
+      "n_estimators": 250,
+      "max_depth": 12,
+      "min_samples_split": 40
     },
-    "rf_precision": 0.4067,
+    "rf_precision": 0.5352,
     "xgb_params": {
       "n_estimators": 150,
       "max_depth": 4,
       "learning_rate": 0.03,
       "subsample": 0.7
     },
-    "xgb_precision": 0.5393
+    "xgb_precision": 0.491
   },
   {
     "symbol": "POWERGRID.NS",
     "rf_params": {
       "n_estimators": 200,
-      "max_depth": 10,
-      "min_samples_split": 50
+      "max_depth": 8,
+      "min_samples_split": 80
     },
-    "rf_precision": 0.5432,
+    "rf_precision": 0.4964,
     "xgb_params": {
-      "n_estimators": 150,
+      "n_estimators": 200,
       "max_depth": 4,
-      "learning_rate": 0.03,
-      "subsample": 0.7
+      "learning_rate": 0.08,
+      "subsample": 0.9
     },
-    "xgb_precision": 0.718
+    "xgb_precision": 0.5177
   },
   {
     "symbol": "COALINDIA.NS",
@@ -125,7 +125,7 @@
       "learning_rate": 0.02,
       "subsample": 0.75
     },
-    "xgb_precision": 0.7083
+    "xgb_precision": 0.7222
   },
   {
     "symbol": "INFY.NS",
@@ -134,14 +134,14 @@
       "max_depth": 8,
       "min_samples_split": 30
     },
-    "rf_precision": 0.3265,
+    "rf_precision": 0.3263,
     "xgb_params": {
-      "n_estimators": 150,
-      "max_depth": 4,
-      "learning_rate": 0.03,
-      "subsample": 0.7
+      "n_estimators": 250,
+      "max_depth": 5,
+      "learning_rate": 0.04,
+      "subsample": 0.85
     },
-    "xgb_precision": 0.6434
+    "xgb_precision": 0.5327
   },
   {
     "symbol": "TCS.NS",
@@ -150,7 +150,7 @@
       "max_depth": 8,
       "min_samples_split": 30
     },
-    "rf_precision": 0.4963,
+    "rf_precision": 0.4946,
     "xgb_params": {
       "n_estimators": 150,
       "max_depth": 4,
