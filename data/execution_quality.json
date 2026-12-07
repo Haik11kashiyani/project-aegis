@@ -1,18 +1,18 @@
 {
   "trades_analysed": 6,
-  "avg_timing_score": 8.6,
-  "avg_slippage_bps": 344.52,
-  "total_slippage_cost": 405.63,
+  "avg_timing_score": 24.3,
+  "avg_slippage_bps": 274.31,
+  "total_slippage_cost": 306.16,
   "overall_grade": "D",
   "grade_distribution": {
     "A": 0,
     "B": 0,
     "C": 0,
-    "D": 0,
-    "F": 6,
+    "D": 5,
+    "F": 1,
     "N/A": 0
   },
-  "best_timing": 14.0,
+  "best_timing": 32.0,
   "worst_timing": 0,
   "improvement_tip": "Entries are consistently near day-highs. Consider waiting for pullbacks or using limit orders.",
   "trade_details": [
@@ -21,73 +21,73 @@
       "entry_price": 2617.199951171875,
       "entry_time": "11:01",
       "day_low": 2486.2,
-      "day_high": 2627.4,
-      "vwap_estimate": 2559.01,
-      "timing_score": 7.2,
-      "slippage_bps": 227.37,
-      "slippage_rupees": 59.51,
-      "grade": "F"
+      "day_high": 2665.0,
+      "vwap_estimate": 2576.23,
+      "timing_score": 26.7,
+      "slippage_bps": 159.01,
+      "slippage_rupees": 41.62,
+      "grade": "D"
     },
     {
       "symbol": "TCS.NS",
       "entry_price": 2614.60009765625,
       "entry_time": "11:07",
       "day_low": 2486.2,
-      "day_high": 2627.4,
-      "vwap_estimate": 2559.01,
-      "timing_score": 9.1,
-      "slippage_bps": 217.21,
-      "slippage_rupees": 56.79,
-      "grade": "F"
+      "day_high": 2665.0,
+      "vwap_estimate": 2576.23,
+      "timing_score": 28.2,
+      "slippage_bps": 148.92,
+      "slippage_rupees": 38.94,
+      "grade": "D"
     },
     {
       "symbol": "TCS.NS",
       "entry_price": 2612.89990234375,
       "entry_time": "11:10",
       "day_low": 2486.2,
-      "day_high": 2627.4,
-      "vwap_estimate": 2559.01,
-      "timing_score": 10.3,
-      "slippage_bps": 210.57,
-      "slippage_rupees": 55.02,
-      "grade": "F"
+      "day_high": 2665.0,
+      "vwap_estimate": 2576.23,
+      "timing_score": 29.1,
+      "slippage_bps": 142.32,
+      "slippage_rupees": 37.19,
+      "grade": "D"
     },
     {
       "symbol": "TCS.NS",
       "entry_price": 2611.699951171875,
       "entry_time": "11:12",
       "day_low": 2486.2,
-      "day_high": 2627.4,
-      "vwap_estimate": 2559.01,
-      "timing_score": 11.1,
-      "slippage_bps": 205.88,
-      "slippage_rupees": 53.77,
-      "grade": "F"
+      "day_high": 2665.0,
+      "vwap_estimate": 2576.23,
+      "timing_score": 29.8,
+      "slippage_bps": 137.66,
+      "slippage_rupees": 35.95,
+      "grade": "D"
     },
     {
       "symbol": "TCS.NS",
       "entry_price": 2607.699951171875,
       "entry_time": "11:17",
       "day_low": 2486.2,
-      "day_high": 2627.4,
-      "vwap_estimate": 2559.01,
-      "timing_score": 14.0,
-      "slippage_bps": 190.25,
-      "slippage_rupees": 49.61,
-      "grade": "F"
+      "day_high": 2665.0,
+      "vwap_estimate": 2576.23,
+      "timing_score": 32.0,
+      "slippage_bps": 122.14,
+      "slippage_rupees": 31.85,
+      "grade": "D"
     },
     {
       "symbol": "INFY.NS",
       "entry_price": 1288.9000244140625,
       "entry_time": "11:22",
       "day_low": 1144.9,
-      "day_high": 1194.7,
-      "vwap_estimate": 1170.04,
+      "day_high": 1223.0,
+      "vwap_estimate": 1178.61,
       "timing_score": 0,
-      "slippage_bps": 1015.86,
-      "slippage_rupees": 130.93,
+      "slippage_bps": 935.79,
+      "slippage_rupees": 120.61,
       "grade": "F"
     }
   ],
-  "timestamp": "2026-12-04 15:10:53 IST"
+  "timestamp": "2026-12-07 18:44:36 IST"
 }
