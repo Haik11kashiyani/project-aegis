@@ -2,9 +2,9 @@
   "parametric_var_95": {
     "method": "Parametric",
     "confidence": 0.95,
-    "var_pct": 2.0198,
-    "var_rupees": 302.97,
-    "mean_daily_return": -0.0006,
+    "var_pct": 2.0189,
+    "var_rupees": 302.84,
+    "mean_daily_return": 0.0003,
     "daily_volatility": 1.2273
   },
   "historical_var_95": {
@@ -22,19 +22,19 @@
     "confidence": 0.95,
     "simulations": 10000,
     "horizon_days": 1,
-    "var_pct": 2.0316,
-    "var_rupees": 304.75,
-    "cvar_pct": 2.5478,
-    "cvar_rupees": 382.16,
-    "sim_mean": -0.0032,
+    "var_pct": 2.0307,
+    "var_rupees": 304.61,
+    "cvar_pct": 2.5469,
+    "cvar_rupees": 382.03,
+    "sim_mean": -0.0023,
     "sim_std": 1.2315
   },
   "parametric_var_99": {
     "method": "Parametric",
     "confidence": 0.99,
-    "var_pct": 2.8563,
-    "var_rupees": 428.45,
-    "mean_daily_return": -0.0006,
+    "var_pct": 2.8554,
+    "var_rupees": 428.32,
+    "mean_daily_return": 0.0003,
     "daily_volatility": 1.2273
   },
   "historical_var_99": {
@@ -52,11 +52,11 @@
     "confidence": 0.99,
     "simulations": 10000,
     "horizon_days": 1,
-    "var_pct": 2.8484,
-    "var_rupees": 427.26,
-    "cvar_pct": 3.3105,
-    "cvar_rupees": 496.57,
-    "sim_mean": -0.0032,
+    "var_pct": 2.8475,
+    "var_rupees": 427.12,
+    "cvar_pct": 3.3096,
+    "cvar_rupees": 496.44,
+    "sim_mean": -0.0023,
     "sim_std": 1.2315
   },
   "stress_tests": [
@@ -118,11 +118,11 @@
   ],
   "drawdowns": {
     "max_drawdown_pct": -20.9684,
-    "max_drawdown_day": 224,
-    "current_drawdown_pct": -11.948,
+    "max_drawdown_day": 223,
+    "current_drawdown_pct": -11.8169,
     "drawdown_periods": 7,
-    "longest_drawdown_days": 195,
-    "avg_drawdown_pct": -9.0044
+    "longest_drawdown_days": 196,
+    "avg_drawdown_pct": -9.0277
   },
   "risk_score": 100,
   "risk_level": "HIGH",
@@ -133,5 +133,5 @@
     "RELIANCE.NS"
   ],
   "observations": 251,
-  "timestamp": "2026-12-07 18:44:29 IST"
+  "timestamp": "2026-12-08 19:51:48 IST"
 }
