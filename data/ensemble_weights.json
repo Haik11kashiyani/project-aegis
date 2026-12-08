@@ -1,92 +1,92 @@
 {
   "TATASTEEL.NS": {
-    "rf_weight": 0.253,
-    "xgb_weight": 0.253,
-    "lstm_weight": 0.2495,
-    "intraday_weight": 0.2445,
-    "rf_accuracy": 0.5175,
-    "xgb_accuracy": 0.5175,
-    "lstm_accuracy": 0.5102
+    "rf_weight": 0.2526,
+    "xgb_weight": 0.2526,
+    "lstm_weight": 0.2489,
+    "intraday_weight": 0.2459,
+    "rf_accuracy": 0.5136,
+    "xgb_accuracy": 0.5136,
+    "lstm_accuracy": 0.5061
   },
   "SBIN.NS": {
-    "rf_weight": 0.2464,
-    "xgb_weight": 0.2443,
-    "lstm_weight": 0.2455,
-    "intraday_weight": 0.2638,
-    "rf_accuracy": 0.4669,
-    "xgb_accuracy": 0.463,
-    "lstm_accuracy": 0.4653
+    "rf_weight": 0.249,
+    "xgb_weight": 0.2469,
+    "lstm_weight": 0.2419,
+    "intraday_weight": 0.2622,
+    "rf_accuracy": 0.4747,
+    "xgb_accuracy": 0.4708,
+    "lstm_accuracy": 0.4612
   },
   "RELIANCE.NS": {
-    "rf_weight": 0.2587,
-    "xgb_weight": 0.2511,
-    "lstm_weight": 0.2476,
-    "intraday_weight": 0.2426,
-    "rf_accuracy": 0.5331,
-    "xgb_accuracy": 0.5175,
-    "lstm_accuracy": 0.5102
+    "rf_weight": 0.2558,
+    "xgb_weight": 0.2539,
+    "lstm_weight": 0.2486,
+    "intraday_weight": 0.2417,
+    "rf_accuracy": 0.5292,
+    "xgb_accuracy": 0.5253,
+    "lstm_accuracy": 0.5143
   },
   "HDFCBANK.NS": {
-    "rf_weight": 0.2777,
-    "xgb_weight": 0.2174,
-    "lstm_weight": 0.2702,
-    "intraday_weight": 0.2347,
-    "rf_accuracy": 0.5914,
-    "xgb_accuracy": 0.463,
-    "lstm_accuracy": 0.5755
+    "rf_weight": 0.2677,
+    "xgb_weight": 0.2274,
+    "lstm_weight": 0.2693,
+    "intraday_weight": 0.2356,
+    "rf_accuracy": 0.5681,
+    "xgb_accuracy": 0.4825,
+    "lstm_accuracy": 0.5714
   },
   "ICICIBANK.NS": {
-    "rf_weight": 0.2526,
-    "xgb_weight": 0.2657,
-    "lstm_weight": 0.2414,
-    "intraday_weight": 0.2404,
+    "rf_weight": 0.2535,
+    "xgb_weight": 0.2629,
+    "lstm_weight": 0.2423,
+    "intraday_weight": 0.2413,
     "rf_accuracy": 0.5253,
-    "xgb_accuracy": 0.5525,
+    "xgb_accuracy": 0.5447,
     "lstm_accuracy": 0.502
   },
   "NTPC.NS": {
-    "rf_weight": 0.2525,
-    "xgb_weight": 0.2563,
-    "lstm_weight": 0.2491,
-    "intraday_weight": 0.2421,
-    "rf_accuracy": 0.5214,
-    "xgb_accuracy": 0.5292,
-    "lstm_accuracy": 0.5143
+    "rf_weight": 0.2535,
+    "xgb_weight": 0.2591,
+    "lstm_weight": 0.2462,
+    "intraday_weight": 0.2413,
+    "rf_accuracy": 0.5253,
+    "xgb_accuracy": 0.537,
+    "lstm_accuracy": 0.5102
   },
   "POWERGRID.NS": {
-    "rf_weight": 0.2427,
-    "xgb_weight": 0.2766,
-    "lstm_weight": 0.2388,
-    "intraday_weight": 0.2418,
-    "rf_accuracy": 0.5019,
-    "xgb_accuracy": 0.572,
-    "lstm_accuracy": 0.4939
+    "rf_weight": 0.2587,
+    "xgb_weight": 0.268,
+    "lstm_weight": 0.2342,
+    "intraday_weight": 0.2391,
+    "rf_accuracy": 0.5409,
+    "xgb_accuracy": 0.5603,
+    "lstm_accuracy": 0.4898
   },
   "COALINDIA.NS": {
-    "rf_weight": 0.2521,
-    "xgb_weight": 0.2502,
-    "lstm_weight": 0.2503,
+    "rf_weight": 0.2502,
+    "xgb_weight": 0.2541,
+    "lstm_weight": 0.2484,
     "intraday_weight": 0.2473,
-    "rf_accuracy": 0.5097,
-    "xgb_accuracy": 0.5058,
-    "lstm_accuracy": 0.5061
+    "rf_accuracy": 0.5058,
+    "xgb_accuracy": 0.5136,
+    "lstm_accuracy": 0.502
   },
   "INFY.NS": {
-    "rf_weight": 0.2555,
-    "xgb_weight": 0.2331,
-    "lstm_weight": 0.2719,
-    "intraday_weight": 0.2396,
-    "rf_accuracy": 0.5331,
-    "xgb_accuracy": 0.4864,
-    "lstm_accuracy": 0.5673
+    "rf_weight": 0.2553,
+    "xgb_weight": 0.2499,
+    "lstm_weight": 0.2621,
+    "intraday_weight": 0.2327,
+    "rf_accuracy": 0.5486,
+    "xgb_accuracy": 0.537,
+    "lstm_accuracy": 0.5633
   },
   "TCS.NS": {
-    "rf_weight": 0.2375,
-    "xgb_weight": 0.2275,
-    "lstm_weight": 0.2785,
-    "intraday_weight": 0.2565,
+    "rf_weight": 0.2338,
+    "xgb_weight": 0.2417,
+    "lstm_weight": 0.2721,
+    "intraday_weight": 0.2525,
     "rf_accuracy": 0.463,
-    "xgb_accuracy": 0.4436,
-    "lstm_accuracy": 0.5429
+    "xgb_accuracy": 0.4786,
+    "lstm_accuracy": 0.5388
   }
 }
