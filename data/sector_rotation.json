@@ -1,125 +1,125 @@
 {
-  "timestamp": "2026-12-08 19:51:43",
+  "timestamp": "2026-12-09 22:05:46",
   "sectors": {
     "Banking": {
       "ticker": "^NSEBANK",
-      "price": 64155.65,
-      "ret_5d": 0.58,
-      "ret_10d": 0.71,
-      "ret_20d": 7.39,
-      "acceleration": -5.92,
-      "vol_trend": -47.2,
-      "momentum_score": 1.33,
+      "price": 64295.95,
+      "ret_5d": 1.61,
+      "ret_10d": 1.2,
+      "ret_20d": 5.76,
+      "acceleration": -3.31,
+      "vol_trend": -45.7,
+      "momentum_score": 1.83,
       "state": "STRONG"
     },
     "IT": {
       "ticker": "^CNXIT",
-      "price": 34655.9,
-      "ret_5d": 6.48,
-      "ret_10d": 7.6,
-      "ret_20d": 6.74,
-      "acceleration": 8.41,
-      "vol_trend": 3.0,
+      "price": 35143.75,
+      "ret_5d": 8.81,
+      "ret_10d": 5.26,
+      "ret_20d": 8.82,
+      "acceleration": 1.88,
+      "vol_trend": 24.5,
       "momentum_score": 7.06,
       "state": "ROTATING_IN"
     },
     "Metal": {
       "ticker": "^CNXMETAL",
-      "price": 11999.2,
-      "ret_5d": 0.86,
-      "ret_10d": 3.63,
-      "ret_20d": -5.25,
-      "acceleration": 12.21,
-      "vol_trend": -40.8,
-      "momentum_score": 1.61,
+      "price": 11938.5,
+      "ret_5d": 0.97,
+      "ret_10d": 1.92,
+      "ret_20d": -6.63,
+      "acceleration": 10.31,
+      "vol_trend": -54.0,
+      "momentum_score": 0.67,
       "state": "STRONG"
     },
     "Energy": {
       "ticker": "^CNXENERGY",
-      "price": 37168.0,
-      "ret_5d": 0.09,
-      "ret_10d": 1.36,
-      "ret_20d": 0.01,
-      "acceleration": 2.69,
-      "vol_trend": -37.0,
-      "momentum_score": 0.72,
-      "state": "STRONG"
+      "price": 36945.0,
+      "ret_5d": -0.84,
+      "ret_10d": 0.18,
+      "ret_20d": -1.61,
+      "acceleration": 1.95,
+      "vol_trend": 44.1,
+      "momentum_score": -0.41,
+      "state": "NEUTRAL"
     },
     "Infra": {
       "ticker": "^CNXINFRA",
-      "price": 9457.3,
-      "ret_5d": 0.09,
-      "ret_10d": -1.47,
-      "ret_20d": -0.06,
-      "acceleration": -2.9,
-      "vol_trend": -24.8,
-      "momentum_score": -0.71,
+      "price": 9437.65,
+      "ret_5d": -0.3,
+      "ret_10d": -1.73,
+      "ret_20d": -1.18,
+      "acceleration": -2.29,
+      "vol_trend": 74.5,
+      "momentum_score": -1.1,
       "state": "WEAKENING"
     },
     "Pharma": {
       "ticker": "^CNXPHARMA",
-      "price": 30304.95,
-      "ret_5d": 2.34,
-      "ret_10d": 4.64,
-      "ret_20d": 4.88,
-      "acceleration": 4.41,
-      "vol_trend": -11.7,
-      "momentum_score": 3.74,
+      "price": 30392.1,
+      "ret_5d": 1.68,
+      "ret_10d": 4.47,
+      "ret_20d": 5.61,
+      "acceleration": 3.38,
+      "vol_trend": -10.5,
+      "momentum_score": 3.47,
       "state": "ROTATING_IN"
     },
     "FMCG": {
       "ticker": "^CNXFMCG",
-      "price": 49675.6,
-      "ret_5d": 1.57,
-      "ret_10d": -0.93,
-      "ret_20d": 6.46,
-      "acceleration": -8.4,
-      "vol_trend": -40.5,
-      "momentum_score": 0.8,
-      "state": "STRONG"
+      "price": 49261.8,
+      "ret_5d": 0.94,
+      "ret_10d": -0.83,
+      "ret_20d": 4.39,
+      "acceleration": -6.1,
+      "vol_trend": -48.5,
+      "momentum_score": 0.4,
+      "state": "NEUTRAL"
     },
     "Auto": {
       "ticker": "^CNXAUTO",
-      "price": 28404.8,
-      "ret_5d": 0.73,
-      "ret_10d": -1.45,
-      "ret_20d": 1.71,
-      "acceleration": -4.65,
-      "vol_trend": -29.6,
-      "momentum_score": -0.26,
-      "state": "NEUTRAL"
+      "price": 28259.0,
+      "ret_5d": 0.46,
+      "ret_10d": -1.27,
+      "ret_20d": -0.93,
+      "acceleration": -1.62,
+      "vol_trend": -34.2,
+      "momentum_score": -0.54,
+      "state": "WEAKENING"
     },
     "Realty": {
       "ticker": "^CNXREALTY",
-      "price": 953.95,
-      "ret_5d": -0.5,
-      "ret_10d": 1.27,
-      "ret_20d": 6.27,
-      "acceleration": -3.67,
-      "vol_trend": -31.0,
-      "momentum_score": 1.07,
-      "state": "STRONG"
+      "price": 942.05,
+      "ret_5d": -1.24,
+      "ret_10d": -3.17,
+      "ret_20d": 5.38,
+      "acceleration": -11.99,
+      "vol_trend": -34.0,
+      "momentum_score": -1.57,
+      "state": "WEAKENING"
     },
     "PSE": {
       "ticker": "^CNXPSE",
-      "price": 9606.0,
-      "ret_5d": 0.37,
-      "ret_10d": 1.79,
-      "ret_20d": 0.3,
-      "acceleration": 3.26,
-      "vol_trend": -40.9,
-      "momentum_score": 1.07,
-      "state": "STRONG"
+      "price": 9568.45,
+      "ret_5d": -0.3,
+      "ret_10d": 1.29,
+      "ret_20d": -0.92,
+      "acceleration": 3.48,
+      "vol_trend": -40.2,
+      "momentum_score": 0.43,
+      "state": "NEUTRAL"
     },
     "Nifty50": {
       "ticker": "^NSEI",
-      "price": 25935.35,
-      "ret_5d": 1.03,
-      "ret_10d": 0.45,
-      "ret_20d": 3.56,
-      "acceleration": -2.64,
-      "vol_trend": -37.8,
-      "momentum_score": 1.0,
+      "price": 25963.35,
+      "ret_5d": 1.23,
+      "ret_10d": 0.3,
+      "ret_20d": 2.8,
+      "acceleration": -2.19,
+      "vol_trend": -37.4,
+      "momentum_score": 0.92,
       "state": "STRONG"
     }
   },
@@ -132,12 +132,12 @@
       "HDFCBANK.NS",
       "ICICIBANK.NS",
       "SBIN.NS",
-      "RELIANCE.NS",
       "TATASTEEL.NS",
-      "NTPC.NS",
       "COALINDIA.NS"
     ],
     "underweight": [
+      "RELIANCE.NS",
+      "NTPC.NS",
       "POWERGRID.NS"
     ],
     "sector_ranking": [
@@ -147,43 +147,43 @@
       ],
       [
         "Pharma",
-        3.74
-      ],
-      [
-        "Metal",
-        1.61
+        3.47
       ],
       [
         "Banking",
-        1.33
-      ],
-      [
-        "Realty",
-        1.07
-      ],
-      [
-        "PSE",
-        1.07
+        1.83
       ],
       [
         "Nifty50",
-        1.0
+        0.92
+      ],
+      [
+        "Metal",
+        0.67
+      ],
+      [
+        "PSE",
+        0.43
       ],
       [
         "FMCG",
-        0.8
+        0.4
       ],
       [
         "Energy",
-        0.72
+        -0.41
       ],
       [
         "Auto",
-        -0.26
+        -0.54
       ],
       [
         "Infra",
-        -0.71
+        -1.1
+      ],
+      [
+        "Realty",
+        -1.57
       ]
     ],
     "stock_adjustments": {
@@ -192,13 +192,13 @@
       "SBIN.NS": 0.0,
       "TCS.NS": 0.15,
       "INFY.NS": 0.15,
-      "RELIANCE.NS": 0.0,
+      "RELIANCE.NS": -0.012,
       "TATASTEEL.NS": 0.0,
-      "NTPC.NS": 0.0,
-      "POWERGRID.NS": -0.021,
+      "NTPC.NS": -0.012,
+      "POWERGRID.NS": -0.033,
       "COALINDIA.NS": 0.0
     },
-    "avg_momentum": 1.58
+    "avg_momentum": 1.01
   },
   "stock_sector_map": {
     "HDFCBANK.NS": "Banking",
