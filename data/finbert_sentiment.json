@@ -2,9 +2,9 @@
   "stocks": {
     "TATASTEEL.NS": {
       "overall": "positive",
-      "positive": 5,
-      "negative": 2,
-      "neutral": 8,
+      "positive": 6,
+      "negative": 3,
+      "neutral": 6,
       "total": 15,
       "avg_score": 0.2,
       "details": [
@@ -19,9 +19,9 @@
           "score": 1.0
         },
         {
-          "text": "Tata Steel Share Price Rises 2.15%: India Operations, Q2 Results and Brokerage Outlook - India Infoline",
-          "label": "neutral",
-          "score": 0.5
+          "text": "Tata Steel-Apollo Deal Tests Power of India\u2019s Minority Investors - Bloomberg.com",
+          "label": "positive",
+          "score": 1.0
         },
         {
           "text": "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters",
@@ -29,12 +29,27 @@
           "score": 1.0
         },
         {
-          "text": "India Shareholder Backlash Puts APL Apollo, Tata Steel Deal on Back Foot - Bloomberg.com",
-          "label": "positive",
+          "text": "Tata Steel Share Price Rises 2.15%: India Operations, Q2 Results and Brokerage Outlook - India Infoline",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Tata Steel shares touch 52-week low; APL Apollo Tubes slides another 20% - Fortune India",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Stocks To Watch Today: Tata Steel, NALCO, NLC India, Karur Vysya Bank, PhysicsWallah, Indian Bank & More - NDTV Profit",
+          "label": "negative",
           "score": 1.0
         },
         {
           "text": "Chinese steel imports threaten Indian industry, Tata Steel CEO calls for level playing field - The Times of India",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard",
           "label": "neutral",
           "score": 0.5
         },
@@ -44,19 +59,14 @@
           "score": 1.0
         },
         {
-          "text": "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
           "text": "Stocks to Watch Today: Tata Steel, APL Apollo, PhysicsWallah, DCB Bank, Welspun Corp, Meesho, Paytm,... - Moneycontrol.com",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "Tata Steel expects UK break-even in Q4FY27, India gains in H2 - scanx.trade",
-          "label": "neutral",
-          "score": 0.5
+          "text": "India Shareholder Backlash Puts APL Apollo, Tata Steel Deal on Back Foot - Bloomberg.com",
+          "label": "positive",
+          "score": 1.0
         },
         {
           "text": "India's Tata Steel to take control of APL Apollo in deal worth up to $3.47 billion - Reuters",
@@ -65,16 +75,6 @@
         },
         {
           "text": "Why Tata Steel and APL Apollo Tyres are down today? - India Infoline",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel to Buy 26.4% in APL Apollo Tubes for $1.7 Billion - Bloomberg",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "JSW Steel, Tata Steel shares in focus as EU imposes 9.5% duty on Indian steel - Upstox",
           "label": "neutral",
           "score": 0.5
         },
@@ -102,17 +102,7 @@
           "score": 0.5
         },
         {
-          "text": "SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
           "text": "State Bank Of India Share Price Today: SBIN Falls 2.05% - Univest",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "State Bank Of India (NSEI:SBIN) Stock Could Be 28% Overvalued On Excess Returns - Simply Wall St",
           "label": "negative",
           "score": 1.0
         },
@@ -120,6 +110,11 @@
           "text": "SBI trades firm in down market, stock up 16% in Nov; brokerages stay upbeat - Business Standard",
           "label": "neutral",
           "score": 0.5
+        },
+        {
+          "text": "State Bank Of India (NSEI:SBIN) Stock Could Be 32% Overvalued On Return Concerns - Simply Wall St",
+          "label": "negative",
+          "score": 1.0
         },
         {
           "text": "Where Could SBI Share Price Potentially be in the Next 5 Years? - Equitymaster",
@@ -132,17 +127,7 @@
           "score": 0.5
         },
         {
-          "text": "State Bank of India targets 12,000 hires and 250 more branches \u2013 report - Yahoo Finance",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
           "text": "State Bank of India shares soar nearly 4% following Q1 results; check net profit, NII and key highlights - Upstox",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "NSE IPO effect: SBI, NIACL, GIC Re, Bank of Baroda, IFCI in focus as SEBI clears NSE's \u20b930,000 crore IPO - Kotak Neo",
           "label": "negative",
           "score": 1.0
         },
@@ -152,7 +137,17 @@
           "score": 0.5
         },
         {
-          "text": "State Bank Of India (NSEI:SBIN) Stock Could Be 32% Overvalued On Return Concerns - Simply Wall St",
+          "text": "NSE IPO effect: SBI, NIACL, GIC Re, Bank of Baroda, IFCI in focus as SEBI clears NSE's \u20b930,000 crore IPO - Kotak Neo",
+          "label": "negative",
+          "score": 1.0
+        },
+        {
+          "text": "SBI Q2 FY27 Results Tuesday: Can the Bank Beat a Record Rs 21,121 Crore Profit? - NiftyTrader",
+          "label": "negative",
+          "score": 1.0
+        },
+        {
+          "text": "State Bank Of India (NSEI:SBIN) Stock Could Be 28% Overvalued On Excess Returns - Simply Wall St",
           "label": "negative",
           "score": 1.0
         },
@@ -162,12 +157,17 @@
           "score": 0.5
         },
         {
+          "text": "SBI stock rating: Jefferies bullish, eyes loan repricing for NIM stability; check target price, upside - Moneycontrol.com",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
           "text": "PSU Bank index nears record high; SBI, PNB, BoI rally up 27% in November - Business Standard",
           "label": "negative",
           "score": 1.0
         },
         {
-          "text": "SBI stock rating: Jefferies bullish, eyes loan repricing for NIM stability; check target price, upside - Moneycontrol.com",
+          "text": "SBI shares decline nearly 3%; Jefferies, Morgan Stanlay and other analysts decode Q1 earnings - Upstox",
           "label": "neutral",
           "score": 0.5
         }
@@ -179,15 +179,55 @@
     "RELIANCE.NS": {
       "overall": "negative",
       "positive": 0,
-      "negative": 1,
-      "neutral": 14,
+      "negative": 2,
+      "neutral": 13,
       "total": 15,
-      "avg_score": -0.0667,
+      "avg_score": -0.1333,
       "details": [
+        {
+          "text": "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",
+          "label": "neutral",
+          "score": 0.5
+        },
         {
           "text": "BNP Paribas India cuts RIL stock target price to Rs 1,800; maintains outperform - Business Standard",
           "label": "neutral",
           "score": 0.5
+        },
+        {
+          "text": "ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",
+          "label": "negative",
+          "score": 1.0
+        },
+        {
+          "text": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "AstraZeneca Pharma India Signs Healthcare LoI With Reliance's Strand Life Sciences - Kotak Neo",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Reliance shares jump over 7%: Why RIL stock is rallying today - India Today",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Reliance\u2019s $19 Billion Rally Keeps India Stock Bulls in the Game - Bloomberg.com",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Indian billionaire Mukesh Ambani's family buys 426,000 Reliance shares as stock jumps 14% - Billionaires.Africa",
+          "label": "negative",
+          "score": 1.0
         },
         {
           "text": "Indian shares fall as IT, Reliance drag; losses deepen in closing auction - Reuters",
@@ -200,27 +240,12 @@
           "score": 0.5
         },
         {
-          "text": "Reliance Industries share rebound is not over yet, says JPMorgan. Target price set at Rs 1,675 - The Economic Times",
+          "text": "India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook - Reuters",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance shares jump over 7%: Why RIL stock is rallying today - India Today",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "IPO: Reliance Jio announces what may be India's biggest-ever share sale - BBC",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance\u2019s $19 Billion Rally Keeps India Stock Bulls in the Game - Bloomberg",
+          "text": "Reliance enters India's growing digital astrology market with JioAstro - Business Standard",
           "label": "neutral",
           "score": 0.5
         },
@@ -230,32 +255,7 @@
           "score": 0.5
         },
         {
-          "text": "Reliance shares fall: What investors should watch now? - Kotak Neo",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stock Markets Today: Sensex, Nifty Higher on Bank Stocks, RIL - Rediff.com",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook - Reuters",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance Industries Shares Fall 2% After Jio Platforms Listing; Q2 Results on October 30 - India Infoline",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance shares surge almost 12%, see best single-day gain in over 6 years: What's driving the rally - The Times of India",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "AstraZeneca Pharma India Signs Healthcare LoI With Reliance's Strand Life Sciences - Kotak Neo",
+          "text": "In the wake of Reliance Jio's listing, what are India's biggest share offerings? - Reuters",
           "label": "neutral",
           "score": 0.5
         }
@@ -265,13 +265,13 @@
       "headline_count": 15
     }
   },
-  "market_sentiment": -0.1111,
+  "market_sentiment": -0.1333,
   "market_label": "NEUTRAL",
   "total_headlines": 45,
-  "positive": 5,
-  "negative": 10,
-  "neutral": 30,
+  "positive": 6,
+  "negative": 12,
+  "neutral": 27,
   "finbert_available": false,
   "method": "keyword",
-  "timestamp": "2026-12-09 22:05:56 IST"
+  "timestamp": "2026-12-10 23:37:52 IST"
 }
