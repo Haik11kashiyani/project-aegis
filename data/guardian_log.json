@@ -1,20 +1,8 @@
 [
   {
-    "time": "2026-12-11 09:55:44",
+    "time": "2026-12-12 00:58:52",
     "action": "STARTUP",
     "message": "Active. Weekly P&L: Rs.0.00, Monthly P&L: Rs.0.00",
-    "severity": "INFO"
-  },
-  {
-    "time": "2026-12-11 09:55:44",
-    "action": "ADJUST",
-    "message": "HIGH_VOLATILE regime \u2014 halved qty to 2",
-    "severity": "INFO"
-  },
-  {
-    "time": "2026-12-11 09:55:44",
-    "action": "APPROVED",
-    "message": "TATASTEEL.NS @ Rs.150.00 x 1 | Checks: TIME, DRAWDOWN, STREAK, VOLATILITY, CONFIDENCE, POSITION, REGIME, RISK_REWARD, LEARNER",
     "severity": "INFO"
   }
 ]

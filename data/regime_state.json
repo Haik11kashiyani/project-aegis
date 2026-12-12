@@ -1,6 +1,6 @@
 {
   "regime": "BEAR",
-  "confidence": 0.7204,
+  "confidence": 0.7151,
   "regime_history": [
     "SIDEWAYS",
     "BEAR",
@@ -66,17 +66,17 @@
   "personality_override": "CONSERVATIVE",
   "sizing_multiplier": 0.5,
   "state_probs": {
-    "BEAR": 0.7204,
-    "SIDEWAYS": 0.1813,
-    "BULL": 0.0983
+    "BEAR": 0.7151,
+    "SIDEWAYS": 0.1931,
+    "BULL": 0.0917
   },
   "state_means": {
-    "BEAR": -0.7958,
-    "SIDEWAYS": -0.0647,
-    "BULL": 0.6933
+    "BEAR": -0.797,
+    "SIDEWAYS": -0.0659,
+    "BULL": 0.7047
   },
   "transition_active": true,
   "lookback_days": 252,
-  "observations": 250,
-  "timestamp": "2026-12-10 18:07:50 UTC"
+  "observations": 249,
+  "timestamp": "2026-12-11 19:29:02 UTC"
 }

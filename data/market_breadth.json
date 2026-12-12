@@ -1,188 +1,188 @@
 {
-  "timestamp": "2026-12-10 23:37:44",
+  "timestamp": "2026-12-12 00:58:58",
   "breadth": {
-    "advance_decline_ratio": 0.21,
-    "advancing": 5,
-    "declining": 24,
-    "pct_above_sma50": 86.2,
-    "pct_above_sma200": 75.9,
-    "breadth_score": 57.5,
-    "signal": "CAUTION",
+    "advance_decline_ratio": 0.0,
+    "advancing": 0,
+    "declining": 29,
+    "pct_above_sma50": 0.0,
+    "pct_above_sma200": 0.0,
+    "breadth_score": 0.0,
+    "signal": "WEAK",
     "stocks_analysed": 29,
     "detail": {
       "RELIANCE.NS": {
-        "price": 1278.8,
-        "change": -3.48,
-        "above_sma50": "True",
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
         "above_sma200": "False"
       },
       "TCS.NS": {
-        "price": 2670.1,
-        "change": -0.85,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "HDFCBANK.NS": {
-        "price": 854.0,
-        "change": -1.44,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "INFY.NS": {
-        "price": 1228.0,
-        "change": -1.98,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "ICICIBANK.NS": {
-        "price": 1660.0,
-        "change": -0.32,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "HINDUNILVR.NS": {
-        "price": 2220.0,
-        "change": -0.61,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "SBIN.NS": {
-        "price": 1130.5,
-        "change": -0.18,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "BHARTIARTL.NS": {
-        "price": 2000.0,
-        "change": -1.52,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "KOTAKBANK.NS": {
-        "price": 510.0,
-        "change": -1.68,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "ITC.NS": {
-        "price": 301.1,
-        "change": 0.2,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "LT.NS": {
-        "price": 4113.0,
-        "change": -0.59,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "AXISBANK.NS": {
-        "price": 1424.0,
-        "change": 0.4,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "BAJFINANCE.NS": {
-        "price": 1073.4,
-        "change": -1.6,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "ASIANPAINT.NS": {
-        "price": 2572.7,
-        "change": -0.12,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "MARUTI.NS": {
-        "price": 13659.0,
-        "change": 1.18,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "TITAN.NS": {
-        "price": 4813.7,
-        "change": 1.01,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "SUNPHARMA.NS": {
-        "price": 1918.0,
-        "change": -0.99,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "WIPRO.NS": {
-        "price": 200.03,
-        "change": -2.09,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "ULTRACEMCO.NS": {
-        "price": 12215.0,
-        "change": -0.16,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "NTPC.NS": {
-        "price": 313.55,
-        "change": -1.34,
+        "price": NaN,
+        "change": NaN,
         "above_sma50": "False",
         "above_sma200": "False"
       },
       "POWERGRID.NS": {
-        "price": 263.9,
-        "change": -1.9,
-        "above_sma50": "True",
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
         "above_sma200": "False"
       },
       "TATASTEEL.NS": {
-        "price": 162.16,
-        "change": -0.97,
+        "price": NaN,
+        "change": NaN,
         "above_sma50": "False",
         "above_sma200": "False"
       },
       "COALINDIA.NS": {
-        "price": 385.9,
-        "change": -0.85,
+        "price": NaN,
+        "change": NaN,
         "above_sma50": "False",
         "above_sma200": "False"
       },
       "ONGC.NS": {
-        "price": 221.4,
-        "change": -0.09,
-        "above_sma50": "True",
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
         "above_sma200": "False"
       },
       "ADANIENT.NS": {
-        "price": 2512.7,
-        "change": -0.05,
+        "price": NaN,
+        "change": NaN,
         "above_sma50": "False",
         "above_sma200": "False"
       },
       "ADANIPORTS.NS": {
-        "price": 1882.8,
-        "change": -1.37,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "HCLTECH.NS": {
-        "price": 1556.5,
-        "change": -3.0,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "TECHM.NS": {
-        "price": 947.8,
-        "change": -1.5,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       },
       "BAJAJFINSV.NS": {
-        "price": 1835.5,
-        "change": 0.25,
-        "above_sma50": "True",
-        "above_sma200": "True"
+        "price": NaN,
+        "change": NaN,
+        "above_sma50": "False",
+        "above_sma200": "False"
       }
     }
   },
@@ -190,6 +190,6 @@
     "vix": 14.52,
     "signal": "NORMAL"
   },
-  "position_size_factor": 0.5,
-  "recommendation": "50% size \u2014 breadth cautious, be selective"
+  "position_size_factor": 0.25,
+  "recommendation": "25% size \u2014 weak breadth or high fear"
 }

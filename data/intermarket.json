@@ -6,32 +6,32 @@
   "macro_bias": "NEUTRAL",
   "instruments": {
     "gold": {
-      "signal": "DOWN",
-      "z": -0.541,
-      "change_5d": -0.6,
-      "change_20d": -6.31,
-      "price": 3748.2
+      "signal": "NEUTRAL",
+      "z": 0.12,
+      "change_5d": -1.07,
+      "change_20d": -3.67,
+      "price": 3742.9
     },
     "usdinr": {
       "signal": "NEUTRAL",
-      "z": 0.427,
-      "change_5d": -0.35,
-      "change_20d": -1.11,
-      "price": 92.66
+      "z": -0.281,
+      "change_5d": 0.07,
+      "change_20d": -1.82,
+      "price": 92.32
     },
     "crude": {
-      "signal": "NEUTRAL",
-      "z": 0.062,
-      "change_5d": -2.88,
-      "change_20d": -5.32,
-      "price": 81.93
+      "signal": "STRONG_DOWN",
+      "z": -2.481,
+      "change_5d": -7.14,
+      "change_20d": -12.99,
+      "price": 77.21
     },
     "us10y": {
-      "signal": "NEUTRAL",
-      "z": -0.322,
-      "change_5d": -3.17,
-      "change_20d": -1.66,
-      "price": 4.91
+      "signal": "DOWN",
+      "z": -0.568,
+      "change_5d": -2.61,
+      "change_20d": -4.15,
+      "price": 4.89
     },
     "nifty": {
       "signal": "DOWN",
@@ -42,16 +42,16 @@
     }
   },
   "correlations": {
-    "gold_vs_usdinr": 0.151,
-    "gold_vs_us10y": 0.079,
+    "gold_vs_usdinr": 0.165,
+    "gold_vs_us10y": 0.068,
     "gold_vs_nifty": 0.035,
-    "crude_vs_gold": -0.378,
-    "crude_vs_usdinr": -0.058,
-    "crude_vs_us10y": 0.028,
-    "crude_vs_nifty": -0.108,
-    "us10y_vs_usdinr": 0.087,
-    "nifty_vs_usdinr": -0.009,
-    "nifty_vs_us10y": -0.269
+    "crude_vs_gold": -0.375,
+    "crude_vs_usdinr": -0.066,
+    "crude_vs_us10y": 0.036,
+    "crude_vs_nifty": -0.107,
+    "us10y_vs_usdinr": 0.105,
+    "nifty_vs_usdinr": 0.002,
+    "nifty_vs_us10y": -0.279
   },
-  "timestamp": "2026-12-10T23:37:56.433415+05:30"
+  "timestamp": "2026-12-12T00:59:07.869495+05:30"
 }
