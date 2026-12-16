@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04 15:09:44 IST",
-  "scan_number": 363,
+  "timestamp": "2026-12-16 10:31:23 IST",
+  "scan_number": 66,
   "status": "ACTIVE",
   "day_pnl": 0.0,
   "day_pnl_pct": 0.0,
@@ -10,21 +10,21 @@
   "smart_exit": true,
   "smart_entry": true,
   "global_mood": {
-    "score": -0.3,
+    "score": -0.25,
     "details": {
-      "india_vix": 15.06,
+      "india_vix": 14.61,
       "vix_signal": "NORMAL",
-      "sp500_change": 0.06,
-      "sp500_signal": "NEUTRAL",
-      "crude_price": 91.09,
-      "crude_change": -1.99,
-      "crude_signal": "BEARISH",
-      "usdinr": 92.95,
-      "usdinr_change": -0.04,
+      "sp500_change": -1.3,
+      "sp500_signal": "WEAK",
+      "crude_price": 82.42,
+      "crude_change": -2.78,
+      "crude_signal": "CAUTIOUS",
+      "usdinr": 92.06,
+      "usdinr_change": -0.14,
       "inr_signal": "STABLE",
-      "composite_mood": -0.3
+      "composite_mood": -0.25
     },
-    "timestamp": 1796376839.6393602
+    "timestamp": 1797397151.0924613
   },
   "neuro_voters": [
     {
@@ -61,401 +61,400 @@
   "broker_mode": "LIVE",
   "broker_name": "PaperBroker",
   "market_breadth": {
-    "timestamp": "2026-12-04 09:45:09",
+    "timestamp": "2026-12-16 04:33:42",
     "breadth": {
-      "advance_decline_ratio": 0.81,
-      "advancing": 13,
-      "declining": 16,
-      "pct_above_sma50": 86.2,
-      "pct_above_sma200": 75.9,
-      "breadth_score": 81.6,
-      "signal": "HEALTHY",
+      "advance_decline_ratio": 0.0,
+      "advancing": 0,
+      "declining": 29,
+      "pct_above_sma50": 0.0,
+      "pct_above_sma200": 0.0,
+      "breadth_score": 0.0,
+      "signal": "WEAK",
       "stocks_analysed": 29,
       "detail": {
         "RELIANCE.NS": {
-          "price": 1327.2,
-          "change": -0.64,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "TCS.NS": {
-          "price": 2547.7,
-          "change": 1.91,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "HDFCBANK.NS": {
-          "price": 851.2,
-          "change": -1.25,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "INFY.NS": {
-          "price": 1172.7,
-          "change": 1.81,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "ICICIBANK.NS": {
-          "price": 1638.8,
-          "change": -0.26,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "HINDUNILVR.NS": {
-          "price": 2189.2,
-          "change": 1.01,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "SBIN.NS": {
-          "price": 1114.0,
-          "change": -0.18,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "BHARTIARTL.NS": {
-          "price": 2059.9,
-          "change": 0.29,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "KOTAKBANK.NS": {
-          "price": 519.3,
-          "change": 0.38,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "ITC.NS": {
-          "price": 299.5,
-          "change": 0.17,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "LT.NS": {
-          "price": 4116.5,
-          "change": -0.33,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "AXISBANK.NS": {
-          "price": 1411.5,
-          "change": 0.28,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "BAJFINANCE.NS": {
-          "price": 1077.5,
-          "change": -1.25,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "ASIANPAINT.NS": {
-          "price": 2593.6,
-          "change": 0.26,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "MARUTI.NS": {
-          "price": 13463.0,
-          "change": -0.93,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "TITAN.NS": {
-          "price": 4586.0,
-          "change": -0.57,
+          "price": NaN,
+          "change": NaN,
           "above_sma50": "False",
-          "above_sma200": "True"
+          "above_sma200": "False"
         },
         "SUNPHARMA.NS": {
-          "price": 1906.9,
-          "change": 0.34,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "WIPRO.NS": {
-          "price": 193.09,
-          "change": 1.33,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "ULTRACEMCO.NS": {
-          "price": 12044.0,
-          "change": -1.46,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "NTPC.NS": {
-          "price": 324.05,
-          "change": -0.69,
-          "above_sma50": "True",
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
           "above_sma200": "False"
         },
         "POWERGRID.NS": {
-          "price": 264.45,
-          "change": -0.21,
-          "above_sma50": "True",
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
           "above_sma200": "False"
         },
         "TATASTEEL.NS": {
-          "price": 159.84,
-          "change": -0.72,
+          "price": NaN,
+          "change": NaN,
           "above_sma50": "False",
           "above_sma200": "False"
         },
         "COALINDIA.NS": {
-          "price": 389.1,
-          "change": -0.36,
+          "price": NaN,
+          "change": NaN,
           "above_sma50": "False",
           "above_sma200": "False"
         },
         "ONGC.NS": {
-          "price": 221.39,
-          "change": -0.92,
-          "above_sma50": "True",
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
           "above_sma200": "False"
         },
         "ADANIENT.NS": {
-          "price": 2611.8,
-          "change": 0.42,
+          "price": NaN,
+          "change": NaN,
           "above_sma50": "False",
           "above_sma200": "False"
         },
         "ADANIPORTS.NS": {
-          "price": 1911.4,
-          "change": -0.55,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "HCLTECH.NS": {
-          "price": 1425.0,
-          "change": 3.37,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "TECHM.NS": {
-          "price": 922.05,
-          "change": 2.91,
-          "above_sma50": "True",
-          "above_sma200": "True"
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
+          "above_sma200": "False"
         },
         "BAJAJFINSV.NS": {
-          "price": 1801.1,
-          "change": -0.93,
-          "above_sma50": "True",
+          "price": NaN,
+          "change": NaN,
+          "above_sma50": "False",
           "above_sma200": "False"
         }
       }
     },
     "vix": {
-      "vix": 15.75,
+      "vix": 14.97,
       "signal": "NORMAL"
     },
-    "position_size_factor": 1.0,
-    "recommendation": "Full size \u2014 breadth healthy, VIX calm"
+    "position_size_factor": 0.25,
+    "recommendation": "25% size \u2014 weak breadth or high fear"
   },
   "sector_rotation": {
-    "timestamp": "2026-12-04 09:45:12",
+    "timestamp": "2026-12-16 04:33:43",
     "sectors": {
       "Banking": {
         "ticker": "^NSEBANK",
-        "price": 63053.15,
-        "ret_5d": -2.68,
-        "ret_10d": -2.45,
-        "ret_20d": 9.14,
-        "acceleration": -14.32,
-        "vol_trend": -48.8,
-        "momentum_score": -1.41,
-        "state": "WEAKENING"
+        "price": 64391.65,
+        "ret_5d": 0.37,
+        "ret_10d": 0.35,
+        "ret_20d": 4.57,
+        "acceleration": -3.86,
+        "vol_trend": -22.1,
+        "momentum_score": 0.78,
+        "state": "STRONG"
       },
       "IT": {
         "ticker": "^CNXIT",
-        "price": 32939.95,
-        "ret_5d": -1.51,
-        "ret_10d": 5.16,
-        "ret_20d": 0.31,
-        "acceleration": 9.78,
-        "vol_trend": 18.1,
-        "momentum_score": 1.99,
+        "price": 33937.5,
+        "ret_5d": -2.07,
+        "ret_10d": 1.93,
+        "ret_20d": 6.25,
+        "acceleration": -2.3,
+        "vol_trend": -0.9,
+        "momentum_score": 0.77,
         "state": "STRONG"
       },
       "Metal": {
         "ticker": "^CNXMETAL",
-        "price": 11771.6,
-        "ret_5d": -1.82,
-        "ret_10d": -4.07,
-        "ret_20d": -6.54,
-        "acceleration": -1.5,
-        "vol_trend": -7.0,
-        "momentum_score": -3.41,
+        "price": 11676.6,
+        "ret_5d": -2.69,
+        "ret_10d": -2.0,
+        "ret_20d": -6.27,
+        "acceleration": 2.35,
+        "vol_trend": -20.7,
+        "momentum_score": -2.7,
         "state": "ROTATING_OUT"
       },
       "Energy": {
         "ticker": "^CNXENERGY",
-        "price": 36972.5,
-        "ret_5d": -1.45,
-        "ret_10d": -0.93,
-        "ret_20d": 0.24,
-        "acceleration": -2.12,
-        "vol_trend": -17.9,
-        "momentum_score": -1.02,
+        "price": 36657.0,
+        "ret_5d": -1.37,
+        "ret_10d": -2.13,
+        "ret_20d": -1.66,
+        "acceleration": -2.62,
+        "vol_trend": 90.2,
+        "momentum_score": -1.78,
         "state": "WEAKENING"
       },
       "Infra": {
         "ticker": "^CNXINFRA",
-        "price": 9424.95,
-        "ret_5d": -2.66,
-        "ret_10d": -2.73,
-        "ret_20d": 0.54,
-        "acceleration": -6.09,
-        "vol_trend": -15.0,
-        "momentum_score": -2.39,
-        "state": "ROTATING_OUT"
+        "price": 9367.75,
+        "ret_5d": -0.95,
+        "ret_10d": -2.04,
+        "ret_20d": -1.81,
+        "acceleration": -2.29,
+        "vol_trend": 104.7,
+        "momentum_score": -1.58,
+        "state": "WEAKENING"
       },
       "Pharma": {
         "ticker": "^CNXPHARMA",
-        "price": 30013.65,
-        "ret_5d": 1.01,
-        "ret_10d": 5.73,
-        "ret_20d": 8.72,
-        "acceleration": 2.91,
-        "vol_trend": -7.3,
-        "momentum_score": 4.16,
-        "state": "ROTATING_IN"
+        "price": 30623.25,
+        "ret_5d": 1.05,
+        "ret_10d": 3.44,
+        "ret_20d": 8.99,
+        "acceleration": -1.91,
+        "vol_trend": -2.8,
+        "momentum_score": 3.06,
+        "state": "STRONG"
       },
       "FMCG": {
         "ticker": "^CNXFMCG",
-        "price": 49014.65,
-        "ret_5d": -1.24,
-        "ret_10d": 0.99,
-        "ret_20d": 5.47,
-        "acceleration": -3.45,
-        "vol_trend": -19.1,
-        "momentum_score": 0.55,
-        "state": "STRONG"
+        "price": 48800.55,
+        "ret_5d": -1.76,
+        "ret_10d": -1.67,
+        "ret_20d": 2.29,
+        "acceleration": -5.69,
+        "vol_trend": -28.8,
+        "momentum_score": -1.32,
+        "state": "WEAKENING"
       },
       "Auto": {
         "ticker": "^CNXAUTO",
-        "price": 28019.7,
-        "ret_5d": -2.51,
-        "ret_10d": -2.67,
-        "ret_20d": 1.51,
-        "acceleration": -6.96,
-        "vol_trend": -28.3,
-        "momentum_score": -2.2,
-        "state": "ROTATING_OUT"
+        "price": 28675.75,
+        "ret_5d": 0.95,
+        "ret_10d": 1.77,
+        "ret_20d": 4.01,
+        "acceleration": -0.44,
+        "vol_trend": -18.3,
+        "momentum_score": 1.67,
+        "state": "STRONG"
       },
       "Realty": {
         "ticker": "^CNXREALTY",
-        "price": 944.15,
-        "ret_5d": -4.16,
-        "ret_10d": 0.56,
-        "ret_20d": 5.39,
-        "acceleration": -4.24,
-        "vol_trend": -15.5,
-        "momentum_score": -0.84,
-        "state": "WEAKENING"
+        "price": 960.35,
+        "ret_5d": 0.67,
+        "ret_10d": -0.85,
+        "ret_20d": 5.66,
+        "acceleration": -7.42,
+        "vol_trend": -25.0,
+        "momentum_score": 0.4,
+        "state": "NEUTRAL"
       },
       "PSE": {
         "ticker": "^CNXPSE",
-        "price": 9551.75,
-        "ret_5d": -1.64,
-        "ret_10d": 0.24,
-        "ret_20d": 0.71,
-        "acceleration": -0.23,
-        "vol_trend": -18.3,
-        "momentum_score": -0.46,
-        "state": "NEUTRAL"
+        "price": 9568.75,
+        "ret_5d": -0.39,
+        "ret_10d": -1.1,
+        "ret_20d": 0.9,
+        "acceleration": -3.13,
+        "vol_trend": 10.8,
+        "momentum_score": -0.62,
+        "state": "WEAKENING"
       },
       "Nifty50": {
         "ticker": "^NSEI",
-        "price": 25603.75,
-        "ret_5d": -2.09,
-        "ret_10d": -0.76,
-        "ret_20d": 4.35,
-        "acceleration": -5.91,
-        "vol_trend": -18.7,
-        "momentum_score": -0.79,
-        "state": "WEAKENING"
+        "price": 25931.5,
+        "ret_5d": -0.01,
+        "ret_10d": 0.15,
+        "ret_20d": 2.53,
+        "acceleration": -2.23,
+        "vol_trend": -22.3,
+        "momentum_score": 0.32,
+        "state": "NEUTRAL"
       }
     },
     "recommendations": {
-      "overweight": [
-        "TCS.NS",
-        "INFY.NS"
-      ],
+      "overweight": [],
       "neutral": [
         "HDFCBANK.NS",
         "ICICIBANK.NS",
         "SBIN.NS",
-        "RELIANCE.NS",
-        "NTPC.NS"
+        "TCS.NS",
+        "INFY.NS"
       ],
       "underweight": [
+        "RELIANCE.NS",
         "TATASTEEL.NS",
+        "NTPC.NS",
         "POWERGRID.NS",
         "COALINDIA.NS"
       ],
       "sector_ranking": [
         [
           "Pharma",
-          4.16
-        ],
-        [
-          "IT",
-          1.99
-        ],
-        [
-          "FMCG",
-          0.55
-        ],
-        [
-          "PSE",
-          -0.46
-        ],
-        [
-          "Nifty50",
-          -0.79
-        ],
-        [
-          "Realty",
-          -0.84
-        ],
-        [
-          "Energy",
-          -1.02
-        ],
-        [
-          "Banking",
-          -1.41
+          3.06
         ],
         [
           "Auto",
-          -2.2
+          1.67
+        ],
+        [
+          "Banking",
+          0.78
+        ],
+        [
+          "IT",
+          0.77
+        ],
+        [
+          "Realty",
+          0.4
+        ],
+        [
+          "Nifty50",
+          0.32
+        ],
+        [
+          "PSE",
+          -0.62
+        ],
+        [
+          "FMCG",
+          -1.32
         ],
         [
           "Infra",
-          -2.39
+          -1.58
+        ],
+        [
+          "Energy",
+          -1.78
         ],
         [
           "Metal",
-          -3.41
+          -2.7
         ]
       ],
       "stock_adjustments": {
         "HDFCBANK.NS": 0.0,
         "ICICIBANK.NS": 0.0,
         "SBIN.NS": 0.0,
-        "TCS.NS": 0.06,
-        "INFY.NS": 0.06,
-        "RELIANCE.NS": 0.0,
-        "TATASTEEL.NS": -0.102,
-        "NTPC.NS": 0.0,
-        "POWERGRID.NS": -0.072,
-        "COALINDIA.NS": -0.102
+        "TCS.NS": 0.0,
+        "INFY.NS": 0.0,
+        "RELIANCE.NS": -0.053,
+        "TATASTEEL.NS": -0.081,
+        "NTPC.NS": -0.053,
+        "POWERGRID.NS": -0.047,
+        "COALINDIA.NS": -0.081
       },
-      "avg_momentum": -0.53
+      "avg_momentum": -0.09
     },
     "stock_sector_map": {
       "HDFCBANK.NS": "Banking",
@@ -471,7 +470,7 @@
     }
   },
   "correlation": {
-    "timestamp": "2026-12-04 09:45:16",
+    "timestamp": "2026-12-16 04:33:45",
     "symbols": [
       "TATASTEEL.NS",
       "SBIN.NS",
@@ -488,191 +487,191 @@
       "matrix": {
         "TATASTEEL.NS": {
           "TATASTEEL.NS": 1.0,
-          "SBIN.NS": 0.416,
-          "RELIANCE.NS": 0.517,
-          "HDFCBANK.NS": 0.246,
-          "ICICIBANK.NS": 0.197,
-          "NTPC.NS": 0.479,
-          "POWERGRID.NS": 0.371,
-          "COALINDIA.NS": 0.525,
-          "INFY.NS": -0.012,
-          "TCS.NS": -0.071
+          "SBIN.NS": 0.463,
+          "RELIANCE.NS": 0.53,
+          "HDFCBANK.NS": 0.342,
+          "ICICIBANK.NS": 0.241,
+          "NTPC.NS": 0.421,
+          "POWERGRID.NS": 0.36,
+          "COALINDIA.NS": 0.533,
+          "INFY.NS": 0.056,
+          "TCS.NS": -0.035
         },
         "SBIN.NS": {
-          "TATASTEEL.NS": 0.416,
+          "TATASTEEL.NS": 0.463,
           "SBIN.NS": 1.0,
-          "RELIANCE.NS": 0.4,
-          "HDFCBANK.NS": 0.383,
-          "ICICIBANK.NS": 0.52,
+          "RELIANCE.NS": 0.378,
+          "HDFCBANK.NS": 0.424,
+          "ICICIBANK.NS": 0.501,
           "NTPC.NS": 0.431,
-          "POWERGRID.NS": 0.53,
-          "COALINDIA.NS": 0.266,
-          "INFY.NS": -0.047,
-          "TCS.NS": -0.015
+          "POWERGRID.NS": 0.486,
+          "COALINDIA.NS": 0.239,
+          "INFY.NS": 0.031,
+          "TCS.NS": 0.068
         },
         "RELIANCE.NS": {
-          "TATASTEEL.NS": 0.517,
-          "SBIN.NS": 0.4,
+          "TATASTEEL.NS": 0.53,
+          "SBIN.NS": 0.378,
           "RELIANCE.NS": 1.0,
-          "HDFCBANK.NS": 0.274,
-          "ICICIBANK.NS": 0.243,
-          "NTPC.NS": 0.372,
+          "HDFCBANK.NS": 0.309,
+          "ICICIBANK.NS": 0.213,
+          "NTPC.NS": 0.376,
           "POWERGRID.NS": 0.282,
-          "COALINDIA.NS": 0.51,
-          "INFY.NS": 0.01,
-          "TCS.NS": 0.168
+          "COALINDIA.NS": 0.539,
+          "INFY.NS": 0.04,
+          "TCS.NS": 0.182
         },
         "HDFCBANK.NS": {
-          "TATASTEEL.NS": 0.246,
-          "SBIN.NS": 0.383,
-          "RELIANCE.NS": 0.274,
+          "TATASTEEL.NS": 0.342,
+          "SBIN.NS": 0.424,
+          "RELIANCE.NS": 0.309,
           "HDFCBANK.NS": 1.0,
-          "ICICIBANK.NS": 0.525,
-          "NTPC.NS": 0.26,
-          "POWERGRID.NS": 0.292,
-          "COALINDIA.NS": 0.097,
-          "INFY.NS": 0.407,
-          "TCS.NS": 0.151
+          "ICICIBANK.NS": 0.54,
+          "NTPC.NS": 0.345,
+          "POWERGRID.NS": 0.339,
+          "COALINDIA.NS": 0.203,
+          "INFY.NS": 0.361,
+          "TCS.NS": 0.133
         },
         "ICICIBANK.NS": {
-          "TATASTEEL.NS": 0.197,
-          "SBIN.NS": 0.52,
-          "RELIANCE.NS": 0.243,
-          "HDFCBANK.NS": 0.525,
+          "TATASTEEL.NS": 0.241,
+          "SBIN.NS": 0.501,
+          "RELIANCE.NS": 0.213,
+          "HDFCBANK.NS": 0.54,
           "ICICIBANK.NS": 1.0,
-          "NTPC.NS": 0.422,
-          "POWERGRID.NS": 0.268,
-          "COALINDIA.NS": 0.095,
-          "INFY.NS": 0.213,
-          "TCS.NS": 0.156
+          "NTPC.NS": 0.39,
+          "POWERGRID.NS": 0.223,
+          "COALINDIA.NS": 0.085,
+          "INFY.NS": 0.224,
+          "TCS.NS": 0.151
         },
         "NTPC.NS": {
-          "TATASTEEL.NS": 0.479,
+          "TATASTEEL.NS": 0.421,
           "SBIN.NS": 0.431,
-          "RELIANCE.NS": 0.372,
-          "HDFCBANK.NS": 0.26,
-          "ICICIBANK.NS": 0.422,
+          "RELIANCE.NS": 0.376,
+          "HDFCBANK.NS": 0.345,
+          "ICICIBANK.NS": 0.39,
           "NTPC.NS": 1.0,
-          "POWERGRID.NS": 0.566,
-          "COALINDIA.NS": 0.466,
-          "INFY.NS": 0.037,
-          "TCS.NS": 0.061
+          "POWERGRID.NS": 0.553,
+          "COALINDIA.NS": 0.475,
+          "INFY.NS": 0.103,
+          "TCS.NS": 0.112
         },
         "POWERGRID.NS": {
-          "TATASTEEL.NS": 0.371,
-          "SBIN.NS": 0.53,
+          "TATASTEEL.NS": 0.36,
+          "SBIN.NS": 0.486,
           "RELIANCE.NS": 0.282,
-          "HDFCBANK.NS": 0.292,
-          "ICICIBANK.NS": 0.268,
-          "NTPC.NS": 0.566,
+          "HDFCBANK.NS": 0.339,
+          "ICICIBANK.NS": 0.223,
+          "NTPC.NS": 0.553,
           "POWERGRID.NS": 1.0,
-          "COALINDIA.NS": 0.164,
-          "INFY.NS": 0.093,
-          "TCS.NS": 0.026
+          "COALINDIA.NS": 0.148,
+          "INFY.NS": 0.183,
+          "TCS.NS": 0.083
         },
         "COALINDIA.NS": {
-          "TATASTEEL.NS": 0.525,
-          "SBIN.NS": 0.266,
-          "RELIANCE.NS": 0.51,
-          "HDFCBANK.NS": 0.097,
-          "ICICIBANK.NS": 0.095,
-          "NTPC.NS": 0.466,
-          "POWERGRID.NS": 0.164,
+          "TATASTEEL.NS": 0.533,
+          "SBIN.NS": 0.239,
+          "RELIANCE.NS": 0.539,
+          "HDFCBANK.NS": 0.203,
+          "ICICIBANK.NS": 0.085,
+          "NTPC.NS": 0.475,
+          "POWERGRID.NS": 0.148,
           "COALINDIA.NS": 1.0,
-          "INFY.NS": -0.091,
-          "TCS.NS": 0.065
+          "INFY.NS": 0.036,
+          "TCS.NS": 0.158
         },
         "INFY.NS": {
-          "TATASTEEL.NS": -0.012,
-          "SBIN.NS": -0.047,
-          "RELIANCE.NS": 0.01,
-          "HDFCBANK.NS": 0.407,
-          "ICICIBANK.NS": 0.213,
-          "NTPC.NS": 0.037,
-          "POWERGRID.NS": 0.093,
-          "COALINDIA.NS": -0.091,
+          "TATASTEEL.NS": 0.056,
+          "SBIN.NS": 0.031,
+          "RELIANCE.NS": 0.04,
+          "HDFCBANK.NS": 0.361,
+          "ICICIBANK.NS": 0.224,
+          "NTPC.NS": 0.103,
+          "POWERGRID.NS": 0.183,
+          "COALINDIA.NS": 0.036,
           "INFY.NS": 1.0,
-          "TCS.NS": 0.739
+          "TCS.NS": 0.748
         },
         "TCS.NS": {
-          "TATASTEEL.NS": -0.071,
-          "SBIN.NS": -0.015,
-          "RELIANCE.NS": 0.168,
-          "HDFCBANK.NS": 0.151,
-          "ICICIBANK.NS": 0.156,
-          "NTPC.NS": 0.061,
-          "POWERGRID.NS": 0.026,
-          "COALINDIA.NS": 0.065,
-          "INFY.NS": 0.739,
+          "TATASTEEL.NS": -0.035,
+          "SBIN.NS": 0.068,
+          "RELIANCE.NS": 0.182,
+          "HDFCBANK.NS": 0.133,
+          "ICICIBANK.NS": 0.151,
+          "NTPC.NS": 0.112,
+          "POWERGRID.NS": 0.083,
+          "COALINDIA.NS": 0.158,
+          "INFY.NS": 0.748,
           "TCS.NS": 1.0
         }
       },
       "high_pairs": [],
-      "avg_correlation": 0.277
+      "avg_correlation": 0.291
     },
     "concentration": {
-      "concentration_score": 27.7,
+      "concentration_score": 29.1,
       "rating": "WELL_DIVERSIFIED",
-      "avg_pairwise_correlation": 0.277,
+      "avg_pairwise_correlation": 0.291,
       "high_correlation_pairs": 0
     }
   },
   "intraday_window": {
-    "current_window": "POWER_HOUR",
+    "current_window": "MORNING_TREND",
     "recommendation": "NEUTRAL",
     "entry_score": 0
   },
   "stocks": [
     {
-      "symbol": "TCS.NS",
-      "name": "TCS",
-      "price": 2551.8,
-      "change_pct": 2.07,
-      "rf_conf": 0.5712,
-      "xgb_conf": 0.6892,
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFCBANK",
+      "price": 869.3,
+      "change_pct": -0.56,
+      "rf_conf": 0.5939,
+      "xgb_conf": 0.684,
       "lstm_conf": 0.5,
-      "intra_conf": 0.5,
-      "avg_conf": 0.5651,
+      "intra_conf": 0.5336,
+      "avg_conf": 0.5779,
       "votes": 1,
       "signal": "WAIT",
-      "reason": "HOLD: Score +0.193 (need >0.15) | 2/6 buy, 1/6 sell | Regime: SIDEWAYS",
+      "reason": "HOLD: Score +0.070 (need >0.15) | 1/6 buy, 1/6 sell | Regime: SIDEWAYS",
       "guardian": "N/A",
-      "guardian_reason": "HOLD: Score +0.193 (need >0.15) | 2/6 buy, 1/6 sell | Regime: SIDEWAYS",
-      "rsi": 57.01,
-      "atr": 75.89,
-      "macd": 46.1716,
-      "sma_50": 2361.88,
-      "sma_200": 2329.13,
-      "sentiment": -0.064,
-      "volume_ratio": 0.94,
+      "guardian_reason": "HOLD: Score +0.070 (need >0.15) | 1/6 buy, 1/6 sell | Regime: SIDEWAYS",
+      "rsi": 63.95,
+      "atr": 17.23,
+      "macd": 24.697,
+      "sma_50": 780.65,
+      "sma_200": 768.89,
+      "sentiment": 0.008,
+      "volume_ratio": 0.13,
       "stop_loss": 0.0,
       "target": 0.0,
       "filters": {},
       "neuro_decision": {
         "should_buy": false,
-        "score": 0.193,
-        "conviction": 0.168,
-        "buy_voters": 2,
+        "score": 0.07,
+        "conviction": 0.135,
+        "buy_voters": 1,
         "sell_voters": 1,
-        "hold_voters": 3,
+        "hold_voters": 4,
         "vetoed": false,
         "veto_reasons": [],
         "regime": "SIDEWAYS",
-        "reasoning": "HOLD: Score +0.193 (need >0.15) | 2/6 buy, 1/6 sell | Regime: SIDEWAYS",
+        "reasoning": "HOLD: Score +0.070 (need >0.15) | 1/6 buy, 1/6 sell | Regime: SIDEWAYS",
         "voters": [
           {
             "name": "Momentum Mike",
-            "vote": 0.4,
-            "conviction": 0.48,
-            "reasoning": "MACD bullish (diff=1.3262) | RSI in sweet spot (57) | Price > EMA20 \u2713 | Negative momentum (-1.9%)",
+            "vote": 0.05,
+            "conviction": 0.06,
+            "reasoning": "MACD bearish | RSI in sweet spot (64) | Dead volume (0.1x) \u2014 no conviction | Price > EMA20 \u2713",
             "veto": false,
             "veto_reason": ""
           },
           {
             "name": "Value Vinay",
-            "vote": 0.0,
-            "conviction": 0.0,
-            "reasoning": "",
+            "vote": -0.1,
+            "conviction": 0.11,
+            "reasoning": "Too far above SMA200 (+13.1%) \u2014 stretched",
             "veto": false,
             "veto_reason": ""
           },
@@ -680,7 +679,7 @@
             "name": "Risk Raj",
             "vote": -0.15,
             "conviction": 0.2,
-            "reasoning": "Normal volatility (ATR=3.0%) | HIGH volatility regime | Late session \u2014 reduced time for recovery",
+            "reasoning": "Normal volatility (ATR=2.0%) | Volume only 0.1x \u2014 slippage risk",
             "veto": false,
             "veto_reason": ""
           },
@@ -694,9 +693,9 @@
           },
           {
             "name": "Pattern Priya",
-            "vote": 0.15,
-            "conviction": 0.17,
-            "reasoning": "Volume favours buyers (76%)",
+            "vote": 0.3,
+            "conviction": 0.34,
+            "reasoning": "Higher highs (3/4) + higher lows (2/4) \u2014 uptrend",
             "veto": false,
             "veto_reason": ""
           },
@@ -712,55 +711,55 @@
       }
     },
     {
-      "symbol": "TATASTEEL.NS",
-      "name": "TATASTEEL",
-      "price": 161.55,
-      "change_pct": 0.34,
-      "rf_conf": 0.4412,
-      "xgb_conf": 0.2691,
+      "symbol": "NTPC.NS",
+      "name": "NTPC",
+      "price": 318.0,
+      "change_pct": -0.31,
+      "rf_conf": 0.5956,
+      "xgb_conf": 0.7802,
       "lstm_conf": 0.5,
-      "intra_conf": 0.4927,
-      "avg_conf": 0.4258,
-      "votes": 0,
+      "intra_conf": 0.5,
+      "avg_conf": 0.594,
+      "votes": 1,
       "signal": "WAIT",
-      "reason": "HOLD: Score -0.417 (need >0.15) | 1/6 buy, 3/6 sell | Regime: TRENDING_DOWN",
+      "reason": "HOLD: Score -0.150 (need >0.15) | 0/6 buy, 2/6 sell | Regime: SIDEWAYS",
       "guardian": "N/A",
-      "guardian_reason": "HOLD: Score -0.417 (need >0.15) | 1/6 buy, 3/6 sell | Regime: TRENDING_DOWN",
-      "rsi": 35.68,
-      "atr": 4.79,
-      "macd": -4.6762,
-      "sma_50": 175.79,
-      "sma_200": 190.28,
-      "sentiment": -0.064,
-      "volume_ratio": 0.58,
+      "guardian_reason": "HOLD: Score -0.150 (need >0.15) | 0/6 buy, 2/6 sell | Regime: SIDEWAYS",
+      "rsi": 47.83,
+      "atr": 6.72,
+      "macd": -0.01,
+      "sma_50": 316.08,
+      "sma_200": 345.23,
+      "sentiment": 0.008,
+      "volume_ratio": 0.1,
       "stop_loss": 0.0,
       "target": 0.0,
       "filters": {},
       "neuro_decision": {
         "should_buy": false,
-        "score": -0.417,
-        "conviction": 0.272,
-        "buy_voters": 1,
-        "sell_voters": 3,
-        "hold_voters": 2,
+        "score": -0.15,
+        "conviction": 0.12,
+        "buy_voters": 0,
+        "sell_voters": 2,
+        "hold_voters": 4,
         "vetoed": false,
         "veto_reasons": [],
-        "regime": "TRENDING_DOWN",
-        "reasoning": "HOLD: Score -0.417 (need >0.15) | 1/6 buy, 3/6 sell | Regime: TRENDING_DOWN",
+        "regime": "SIDEWAYS",
+        "reasoning": "HOLD: Score -0.150 (need >0.15) | 0/6 buy, 2/6 sell | Regime: SIDEWAYS",
         "voters": [
           {
             "name": "Momentum Mike",
-            "vote": -0.6,
-            "conviction": 0.72,
-            "reasoning": "MACD bearish | Price < EMA20 \u2014 not trending up | Negative momentum (-2.5%)",
+            "vote": -0.25,
+            "conviction": 0.3,
+            "reasoning": "MACD bearish | RSI in sweet spot (48) | Dead volume (0.1x) \u2014 no conviction | Price < EMA20 \u2014 not trending up",
             "veto": false,
             "veto_reason": ""
           },
           {
             "name": "Value Vinay",
-            "vote": 0.3,
-            "conviction": 0.33,
-            "reasoning": "Near BB lower (21% of band) \u2014 value zone",
+            "vote": 0.0,
+            "conviction": 0.0,
+            "reasoning": "",
             "veto": false,
             "veto_reason": ""
           },
@@ -768,7 +767,7 @@
             "name": "Risk Raj",
             "vote": -0.15,
             "conviction": 0.2,
-            "reasoning": "Normal volatility (ATR=3.0%) | HIGH volatility regime | Late session \u2014 reduced time for recovery",
+            "reasoning": "Normal volatility (ATR=2.1%) | Volume only 0.1x \u2014 slippage risk",
             "veto": false,
             "veto_reason": ""
           },
@@ -784,15 +783,15 @@
             "name": "Pattern Priya",
             "vote": -0.05,
             "conviction": 0.06,
-            "reasoning": "Lower highs and lows \u2014 downtrend | Hammer candle \u2014 bullish reversal signal | Volume favours sellers (27%) | Near support (13% of range)",
+            "reasoning": "Volume favours sellers (34%) | Near support (25% of range)",
             "veto": false,
             "veto_reason": ""
           },
           {
             "name": "Quant Qasim",
-            "vote": -0.15,
-            "conviction": 0.19,
-            "reasoning": "Low confidence (37.75%) | Tree/NN disagree (gap=25.77%)",
+            "vote": 0.0,
+            "conviction": 0.0,
+            "reasoning": "",
             "veto": false,
             "veto_reason": ""
           }
@@ -802,61 +801,61 @@
     {
       "symbol": "POWERGRID.NS",
       "name": "POWERGRID",
-      "price": 262.75,
-      "change_pct": -0.85,
-      "rf_conf": 0.6158,
-      "xgb_conf": 0.8143,
+      "price": 264.0,
+      "change_pct": 0.19,
+      "rf_conf": 0.637,
+      "xgb_conf": 0.8773,
       "lstm_conf": 0.5,
-      "intra_conf": 0.4474,
-      "avg_conf": 0.5944,
+      "intra_conf": 0.474,
+      "avg_conf": 0.6221,
       "votes": 1,
       "signal": "WAIT",
-      "reason": "HOLD: Score -0.286 (need >0.15) | 0/6 buy, 2/6 sell | Regime: SIDEWAYS",
+      "reason": "HOLD: Score -0.183 (need >0.15) | 1/6 buy, 3/6 sell | Regime: SIDEWAYS",
       "guardian": "N/A",
-      "guardian_reason": "HOLD: Score -0.286 (need >0.15) | 0/6 buy, 2/6 sell | Regime: SIDEWAYS",
-      "rsi": 49.87,
-      "atr": 7.03,
-      "macd": 2.9806,
-      "sma_50": 257.52,
-      "sma_200": 278.55,
-      "sentiment": -0.064,
-      "volume_ratio": 0.61,
+      "guardian_reason": "HOLD: Score -0.183 (need >0.15) | 1/6 buy, 3/6 sell | Regime: SIDEWAYS",
+      "rsi": 50.13,
+      "atr": 6.13,
+      "macd": 1.3399,
+      "sma_50": 258.21,
+      "sma_200": 277.49,
+      "sentiment": 0.008,
+      "volume_ratio": 0.1,
       "stop_loss": 0.0,
       "target": 0.0,
       "filters": {},
       "neuro_decision": {
         "should_buy": false,
-        "score": -0.286,
-        "conviction": 0.134,
-        "buy_voters": 0,
-        "sell_voters": 2,
-        "hold_voters": 4,
+        "score": -0.183,
+        "conviction": 0.197,
+        "buy_voters": 1,
+        "sell_voters": 3,
+        "hold_voters": 2,
         "vetoed": false,
         "veto_reasons": [],
         "regime": "SIDEWAYS",
-        "reasoning": "HOLD: Score -0.286 (need >0.15) | 0/6 buy, 2/6 sell | Regime: SIDEWAYS",
+        "reasoning": "HOLD: Score -0.183 (need >0.15) | 1/6 buy, 3/6 sell | Regime: SIDEWAYS",
         "voters": [
           {
             "name": "Momentum Mike",
             "vote": -0.4,
             "conviction": 0.48,
-            "reasoning": "MACD bearish | RSI in sweet spot (50) | Price < EMA20 \u2014 not trending up | Negative momentum (-6.1%)",
+            "reasoning": "MACD bearish | RSI in sweet spot (50) | Dead volume (0.1x) \u2014 no conviction | Price < EMA20 \u2014 not trending up",
             "veto": false,
             "veto_reason": ""
           },
           {
             "name": "Value Vinay",
-            "vote": 0.0,
-            "conviction": 0.0,
-            "reasoning": "",
+            "vote": 0.2,
+            "conviction": 0.22,
+            "reasoning": "Price slightly below SMA200 (-4.9%) \u2014 discount",
             "veto": false,
             "veto_reason": ""
           },
           {
             "name": "Risk Raj",
-            "vote": 0.0,
-            "conviction": 0.0,
-            "reasoning": "Normal volatility (ATR=2.7%) | Late session \u2014 reduced time for recovery",
+            "vote": -0.15,
+            "conviction": 0.2,
+            "reasoning": "Normal volatility (ATR=2.3%) | Volume only 0.1x \u2014 slippage risk",
             "veto": false,
             "veto_reason": ""
           },
@@ -870,9 +869,9 @@
           },
           {
             "name": "Pattern Priya",
-            "vote": -0.2,
-            "conviction": 0.23,
-            "reasoning": "Lower highs and lows \u2014 downtrend",
+            "vote": -0.15,
+            "conviction": 0.17,
+            "reasoning": "Volume favours sellers (40%)",
             "veto": false,
             "veto_reason": ""
           },
@@ -880,7 +879,7 @@
             "name": "Quant Qasim",
             "vote": 0.0,
             "conviction": 0.0,
-            "reasoning": "\u26a0 Overfit: Flip-flopping: changed direction 2 times in 3 ticks",
+            "reasoning": "Models disagree (spread=41.39%)",
             "veto": false,
             "veto_reason": ""
           }
