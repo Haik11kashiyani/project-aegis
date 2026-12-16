@@ -6,52 +6,52 @@
   "macro_bias": "NEUTRAL",
   "instruments": {
     "gold": {
-      "signal": "UP",
-      "z": 0.598,
-      "change_5d": -1.9,
-      "change_20d": -3.32,
-      "price": 3724.9
+      "signal": "DOWN",
+      "z": -0.981,
+      "change_5d": -3.78,
+      "change_20d": -5.33,
+      "price": 3658.1
     },
     "usdinr": {
-      "signal": "DOWN",
-      "z": -0.732,
-      "change_5d": -0.81,
-      "change_20d": -2.11,
-      "price": 91.98
+      "signal": "NEUTRAL",
+      "z": -0.035,
+      "change_5d": -0.5,
+      "change_20d": -1.49,
+      "price": 92.08
     },
     "crude": {
-      "signal": "NEUTRAL",
-      "z": -0.461,
-      "change_5d": -7.5,
-      "change_20d": -11.2,
-      "price": 76.12
+      "signal": "UP",
+      "z": 1.359,
+      "change_5d": -4.66,
+      "change_20d": -9.09,
+      "price": 78.19
     },
     "us10y": {
-      "signal": "NEUTRAL",
-      "z": -0.106,
-      "change_5d": -3.3,
-      "change_20d": -5.51,
-      "price": 4.84
+      "signal": "UP",
+      "z": 1.0,
+      "change_5d": -1.17,
+      "change_20d": -4.39,
+      "price": 4.88
     },
     "nifty": {
-      "signal": "NEUTRAL",
-      "z": -0.083,
-      "change_5d": 0.04,
-      "change_20d": 3.13,
-      "price": 25931.5
+      "signal": "DOWN",
+      "z": -1.028,
+      "change_5d": -1.14,
+      "change_20d": 1.1,
+      "price": 25666.7
     }
   },
   "correlations": {
-    "gold_vs_usdinr": 0.185,
-    "gold_vs_us10y": 0.067,
-    "gold_vs_nifty": 0.039,
-    "crude_vs_gold": -0.388,
-    "crude_vs_usdinr": -0.084,
-    "crude_vs_us10y": 0.047,
-    "crude_vs_nifty": -0.128,
+    "gold_vs_usdinr": 0.179,
+    "gold_vs_us10y": 0.081,
+    "gold_vs_nifty": 0.06,
+    "crude_vs_gold": -0.422,
+    "crude_vs_usdinr": -0.08,
+    "crude_vs_us10y": 0.11,
+    "crude_vs_nifty": -0.138,
     "us10y_vs_usdinr": 0.107,
-    "nifty_vs_usdinr": 0.006,
-    "nifty_vs_us10y": -0.282
+    "nifty_vs_usdinr": 0.01,
+    "nifty_vs_us10y": -0.327
   },
-  "timestamp": "2026-12-16T04:33:52.378126+05:30"
+  "timestamp": "2026-12-16T19:50:55.343917+05:30"
 }
