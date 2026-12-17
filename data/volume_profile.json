@@ -2,60 +2,60 @@
   "stocks": {
     "TATASTEEL.NS": {
       "symbol": "TATASTEEL.NS",
-      "current_price": 162.25999450683594,
+      "current_price": 161.97000122070312,
       "vwap": {
-        "vwap": 172.4,
-        "upper_1sd": 182.03,
-        "lower_1sd": 162.77,
-        "upper_2sd": 191.66,
-        "lower_2sd": 153.14,
-        "std": 9.63
+        "vwap": 172.1,
+        "upper_1sd": 181.64,
+        "lower_1sd": 162.55,
+        "upper_2sd": 191.18,
+        "lower_2sd": 153.01,
+        "std": 9.54
       },
       "volume_profile": {
         "poc": 162.98,
         "value_area_high": 187.14,
         "value_area_low": 159.83,
-        "total_volume": 1781959829.0,
+        "total_volume": 1765366549.0,
         "histogram": [
           {
             "price": 159.83,
             "volume": 153596565.0,
-            "pct": 8.62,
+            "pct": 8.7,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 160.88,
             "volume": 121444374.0,
-            "pct": 6.82,
+            "pct": 6.88,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 161.93,
-            "volume": 96100451.0,
-            "pct": 5.39,
+            "volume": 108521299.0,
+            "pct": 6.15,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 162.98,
             "volume": 254167589.0,
-            "pct": 14.26,
+            "pct": 14.4,
             "is_poc": true,
             "in_value_area": true
           },
           {
             "price": 164.03,
             "volume": 65080778.0,
-            "pct": 3.65,
+            "pct": 3.69,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 165.08,
             "volume": 73738651.0,
-            "pct": 4.14,
+            "pct": 4.18,
             "is_poc": false,
             "in_value_area": true
           },
@@ -69,7 +69,7 @@
           {
             "price": 167.18,
             "volume": 45945997.0,
-            "pct": 2.58,
+            "pct": 2.6,
             "is_poc": false,
             "in_value_area": false
           },
@@ -83,7 +83,7 @@
           {
             "price": 169.28,
             "volume": 49248167.0,
-            "pct": 2.76,
+            "pct": 2.79,
             "is_poc": false,
             "in_value_area": false
           },
@@ -97,77 +97,77 @@
           {
             "price": 171.38,
             "volume": 101524772.0,
-            "pct": 5.7,
+            "pct": 5.75,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 172.43,
             "volume": 21577704.0,
-            "pct": 1.21,
+            "pct": 1.22,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 173.48,
             "volume": 46042852.0,
-            "pct": 2.58,
+            "pct": 2.61,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 174.53,
             "volume": 63468683.0,
-            "pct": 3.56,
+            "pct": 3.6,
             "is_poc": false,
-            "in_value_area": false
+            "in_value_area": true
           },
           {
             "price": 175.59,
             "volume": 54551361.0,
-            "pct": 3.06,
+            "pct": 3.09,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 176.64,
             "volume": 29908885.0,
-            "pct": 1.68,
+            "pct": 1.69,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 177.69,
             "volume": 131502259.0,
-            "pct": 7.38,
+            "pct": 7.45,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 178.74,
             "volume": 38083264.0,
-            "pct": 2.14,
+            "pct": 2.16,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 179.79,
             "volume": 13367958.0,
-            "pct": 0.75,
+            "pct": 0.76,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 180.84,
             "volume": 49626832.0,
-            "pct": 2.78,
+            "pct": 2.81,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 181.89,
             "volume": 19082593.0,
-            "pct": 1.07,
+            "pct": 1.08,
             "is_poc": false,
             "in_value_area": false
           },
@@ -181,35 +181,35 @@
           {
             "price": 183.99,
             "volume": 99812759.0,
-            "pct": 5.6,
+            "pct": 5.65,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 185.04,
-            "volume": 76633826.0,
-            "pct": 4.3,
+            "volume": 47619698.0,
+            "pct": 2.7,
             "is_poc": false,
-            "in_value_area": true
+            "in_value_area": false
           },
           {
             "price": 186.09,
             "volume": 13050423.0,
-            "pct": 0.73,
+            "pct": 0.74,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 187.14,
             "volume": 80859627.0,
-            "pct": 4.54,
+            "pct": 4.58,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 188.19,
             "volume": 33811414.0,
-            "pct": 1.9,
+            "pct": 1.92,
             "is_poc": false,
             "in_value_area": false
           },
@@ -223,7 +223,7 @@
           {
             "price": 190.29,
             "volume": 39798327.0,
-            "pct": 2.23,
+            "pct": 2.25,
             "is_poc": false,
             "in_value_area": false
           }
@@ -231,89 +231,89 @@
         "bins": 30
       },
       "volume_delta": {
-        "total_buy_volume": 817055630.0,
-        "total_sell_volume": 964904199.0,
-        "delta": -147848568.0,
+        "total_buy_volume": 822630633.0,
+        "total_sell_volume": 942735916.0,
+        "delta": -120105283.0,
         "pressure": "SELL",
-        "strength_pct": 8.3,
-        "recent_delta_5bar": -9728774.0,
+        "strength_pct": 6.8,
+        "recent_delta_5bar": -1724797.0,
         "recent_pressure": "SELL"
       },
       "above_vwap": false,
-      "vwap_distance_pct": -5.88,
+      "vwap_distance_pct": -5.89,
       "in_value_area": "True",
-      "timestamp": "2026-12-16 19:50:51 IST"
+      "timestamp": "2026-12-17 15:17:38 IST"
     },
     "SBIN.NS": {
       "symbol": "SBIN.NS",
-      "current_price": 1074.0,
+      "current_price": 1085.800048828125,
       "vwap": {
-        "vwap": 1045.76,
-        "upper_1sd": 1122.61,
-        "lower_1sd": 968.92,
-        "upper_2sd": 1199.45,
-        "lower_2sd": 892.08,
-        "std": 76.84
+        "vwap": 1046.52,
+        "upper_1sd": 1123.23,
+        "lower_1sd": 969.81,
+        "upper_2sd": 1199.95,
+        "lower_2sd": 893.1,
+        "std": 76.71
       },
       "volume_profile": {
         "poc": 958.76,
         "value_area_high": 1146.34,
         "value_area_low": 943.75,
-        "total_volume": 746789226.0,
+        "total_volume": 748200609.0,
         "histogram": [
           {
             "price": 943.75,
             "volume": 27834619.0,
-            "pct": 3.73,
+            "pct": 3.72,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 951.25,
             "volume": 31295826.0,
-            "pct": 4.19,
+            "pct": 4.18,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 958.76,
             "volume": 109039453.0,
-            "pct": 14.6,
+            "pct": 14.57,
             "is_poc": true,
             "in_value_area": true
           },
           {
             "price": 966.26,
             "volume": 60522262.0,
-            "pct": 8.1,
+            "pct": 8.09,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 973.76,
             "volume": 36660282.0,
-            "pct": 4.91,
+            "pct": 4.9,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 981.27,
             "volume": 18640878.0,
-            "pct": 2.5,
+            "pct": 2.49,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 988.77,
             "volume": 20578041.0,
-            "pct": 2.76,
+            "pct": 2.75,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 996.27,
-            "volume": 9289510.0,
-            "pct": 1.24,
+            "volume": 3590054.0,
+            "pct": 0.48,
             "is_poc": false,
             "in_value_area": false
           },
@@ -334,7 +334,7 @@
           {
             "price": 1018.78,
             "volume": 15801292.0,
-            "pct": 2.12,
+            "pct": 2.11,
             "is_poc": false,
             "in_value_area": false
           },
@@ -369,7 +369,7 @@
           {
             "price": 1056.3,
             "volume": 24841448.0,
-            "pct": 3.33,
+            "pct": 3.32,
             "is_poc": false,
             "in_value_area": false
           },
@@ -382,15 +382,15 @@
           },
           {
             "price": 1071.31,
-            "volume": 21939032.0,
-            "pct": 2.94,
+            "volume": 21721125.0,
+            "pct": 2.9,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 1078.81,
-            "volume": 42859516.0,
-            "pct": 5.74,
+            "volume": 50188262.0,
+            "pct": 6.71,
             "is_poc": false,
             "in_value_area": true
           },
@@ -432,14 +432,14 @@
           {
             "price": 1123.83,
             "volume": 75197812.0,
-            "pct": 10.07,
+            "pct": 10.05,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 1131.33,
             "volume": 74204723.0,
-            "pct": 9.94,
+            "pct": 9.92,
             "is_poc": false,
             "in_value_area": true
           },
@@ -467,7 +467,7 @@
           {
             "price": 1161.35,
             "volume": 17524838.0,
-            "pct": 2.35,
+            "pct": 2.34,
             "is_poc": false,
             "in_value_area": false
           }
@@ -475,35 +475,35 @@
         "bins": 30
       },
       "volume_delta": {
-        "total_buy_volume": 401438542.0,
-        "total_sell_volume": 345350684.0,
-        "delta": 56087857.0,
+        "total_buy_volume": 400742036.0,
+        "total_sell_volume": 347458573.0,
+        "delta": 53283463.0,
         "pressure": "BUY",
-        "strength_pct": 7.51,
-        "recent_delta_5bar": -26183758.0,
+        "strength_pct": 7.12,
+        "recent_delta_5bar": -16639388.0,
         "recent_pressure": "SELL"
       },
       "above_vwap": true,
-      "vwap_distance_pct": 2.7,
+      "vwap_distance_pct": 3.75,
       "in_value_area": "True",
-      "timestamp": "2026-12-16 19:50:51 IST"
+      "timestamp": "2026-12-17 15:17:39 IST"
     },
     "RELIANCE.NS": {
       "symbol": "RELIANCE.NS",
-      "current_price": 1240.0,
+      "current_price": 1238.5999755859375,
       "vwap": {
-        "vwap": 1272.09,
-        "upper_1sd": 1343.13,
-        "lower_1sd": 1201.04,
-        "upper_2sd": 1414.18,
-        "lower_2sd": 1130.0,
-        "std": 71.05
+        "vwap": 1272.13,
+        "upper_1sd": 1343.14,
+        "lower_1sd": 1201.13,
+        "upper_2sd": 1414.15,
+        "lower_2sd": 1130.12,
+        "std": 71.01
       },
       "volume_profile": {
         "poc": 1296.95,
         "value_area_high": 1368.41,
         "value_area_low": 1161.97,
-        "total_volume": 1047240903.0,
+        "total_volume": 1047537245.0,
         "histogram": [
           {
             "price": 1161.97,
@@ -529,7 +529,7 @@
           {
             "price": 1185.79,
             "volume": 60494379.0,
-            "pct": 5.78,
+            "pct": 5.77,
             "is_poc": false,
             "in_value_area": true
           },
@@ -563,15 +563,15 @@
           },
           {
             "price": 1225.49,
-            "volume": 28261450.0,
-            "pct": 2.7,
+            "volume": 13138735.0,
+            "pct": 1.25,
             "is_poc": false,
             "in_value_area": false
           },
           {
             "price": 1233.43,
-            "volume": 11739149.0,
-            "pct": 1.12,
+            "volume": 27158206.0,
+            "pct": 2.59,
             "is_poc": false,
             "in_value_area": false
           },
@@ -683,7 +683,7 @@
           {
             "price": 1360.47,
             "volume": 36497156.0,
-            "pct": 3.49,
+            "pct": 3.48,
             "is_poc": false,
             "in_value_area": true
           },
@@ -719,22 +719,22 @@
         "bins": 30
       },
       "volume_delta": {
-        "total_buy_volume": 564505942.0,
-        "total_sell_volume": 482734961.0,
-        "delta": 81770981.0,
+        "total_buy_volume": 573506825.0,
+        "total_sell_volume": 474030420.0,
+        "delta": 99476406.0,
         "pressure": "BUY",
-        "strength_pct": 7.81,
-        "recent_delta_5bar": -38383961.0,
+        "strength_pct": 9.5,
+        "recent_delta_5bar": -18285897.0,
         "recent_pressure": "SELL"
       },
       "above_vwap": false,
-      "vwap_distance_pct": -2.52,
+      "vwap_distance_pct": -2.64,
       "in_value_area": "True",
-      "timestamp": "2026-12-16 19:50:51 IST"
+      "timestamp": "2026-12-17 15:17:39 IST"
     }
   },
   "market_pressure": "BUY",
   "buy_pressure_count": 2,
   "sell_pressure_count": 1,
-  "timestamp": "2026-12-16 19:50:51 IST"
+  "timestamp": "2026-12-17 15:17:39 IST"
 }
