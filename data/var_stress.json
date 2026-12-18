@@ -2,10 +2,10 @@
   "parametric_var_95": {
     "method": "Parametric",
     "confidence": 0.95,
-    "var_pct": 2.0306,
-    "var_rupees": 304.59,
-    "mean_daily_return": -0.0068,
-    "daily_volatility": 1.2301
+    "var_pct": 2.03,
+    "var_rupees": 304.5,
+    "mean_daily_return": -0.0076,
+    "daily_volatility": 1.2293
   },
   "historical_var_95": {
     "method": "Historical",
@@ -22,20 +22,20 @@
     "confidence": 0.95,
     "simulations": 10000,
     "horizon_days": 1,
-    "var_pct": 2.0425,
-    "var_rupees": 306.37,
-    "cvar_pct": 2.5598,
-    "cvar_rupees": 383.96,
-    "sim_mean": -0.0094,
-    "sim_std": 1.2343
+    "var_pct": 2.0419,
+    "var_rupees": 306.28,
+    "cvar_pct": 2.5588,
+    "cvar_rupees": 383.82,
+    "sim_mean": -0.0103,
+    "sim_std": 1.2335
   },
   "parametric_var_99": {
     "method": "Parametric",
     "confidence": 0.99,
-    "var_pct": 2.869,
-    "var_rupees": 430.35,
-    "mean_daily_return": -0.0068,
-    "daily_volatility": 1.2301
+    "var_pct": 2.8678,
+    "var_rupees": 430.18,
+    "mean_daily_return": -0.0076,
+    "daily_volatility": 1.2293
   },
   "historical_var_99": {
     "method": "Historical",
@@ -52,12 +52,12 @@
     "confidence": 0.99,
     "simulations": 10000,
     "horizon_days": 1,
-    "var_pct": 2.8611,
-    "var_rupees": 429.16,
-    "cvar_pct": 3.3242,
-    "cvar_rupees": 498.63,
-    "sim_mean": -0.0094,
-    "sim_std": 1.2343
+    "var_pct": 2.8599,
+    "var_rupees": 428.98,
+    "cvar_pct": 3.3227,
+    "cvar_rupees": 498.41,
+    "sim_mean": -0.0103,
+    "sim_std": 1.2335
   },
   "stress_tests": [
     {
@@ -118,11 +118,11 @@
   ],
   "drawdowns": {
     "max_drawdown_pct": -20.9684,
-    "max_drawdown_day": 216,
-    "current_drawdown_pct": -15.9791,
+    "max_drawdown_day": 215,
+    "current_drawdown_pct": -15.0522,
     "drawdown_periods": 6,
-    "longest_drawdown_days": 203,
-    "avg_drawdown_pct": -9.4178
+    "longest_drawdown_days": 204,
+    "avg_drawdown_pct": -9.4413
   },
   "risk_score": 100,
   "risk_level": "HIGH",
@@ -133,5 +133,5 @@
     "RELIANCE.NS"
   ],
   "observations": 251,
-  "timestamp": "2026-12-17 15:17:37 IST"
+  "timestamp": "2026-12-18 15:05:06 IST"
 }
