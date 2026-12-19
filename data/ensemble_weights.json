@@ -54,11 +54,11 @@
     "lstm_accuracy": 0.5224
   },
   "POWERGRID.NS": {
-    "rf_weight": 0.2418,
-    "xgb_weight": 0.2779,
-    "lstm_weight": 0.2356,
-    "intraday_weight": 0.2446,
-    "rf_accuracy": 0.4942,
+    "rf_weight": 0.2447,
+    "xgb_weight": 0.2769,
+    "lstm_weight": 0.2348,
+    "intraday_weight": 0.2437,
+    "rf_accuracy": 0.5019,
     "xgb_accuracy": 0.5681,
     "lstm_accuracy": 0.4816
   },
@@ -81,11 +81,11 @@
     "lstm_accuracy": 0.5755
   },
   "TCS.NS": {
-    "rf_weight": 0.2451,
-    "xgb_weight": 0.2274,
-    "lstm_weight": 0.2756,
-    "intraday_weight": 0.2519,
-    "rf_accuracy": 0.4864,
+    "rf_weight": 0.2436,
+    "xgb_weight": 0.2279,
+    "lstm_weight": 0.2761,
+    "intraday_weight": 0.2524,
+    "rf_accuracy": 0.4825,
     "xgb_accuracy": 0.4514,
     "lstm_accuracy": 0.5469
   }

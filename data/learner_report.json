@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 16:49",
+  "generated_at": "2026-12-19 10:21",
   "model_health": "HEALTHY",
   "trading_allowed": true,
   "unhealthy_reasons": [],
@@ -14,7 +14,7 @@
     "best_stocks": [],
     "worst_stocks": [],
     "optimal_confidence": 0.65,
-    "analysis_date": "2026-12-18 16:45"
+    "analysis_date": "2026-12-19 10:17"
   },
   "risk_params": {
     "recommended_atr_stop": 1.5,
@@ -80,11 +80,11 @@
       "lstm_accuracy": 0.5224
     },
     "POWERGRID.NS": {
-      "rf_weight": 0.2418,
-      "xgb_weight": 0.2779,
-      "lstm_weight": 0.2356,
-      "intraday_weight": 0.2446,
-      "rf_accuracy": 0.4942,
+      "rf_weight": 0.2447,
+      "xgb_weight": 0.2769,
+      "lstm_weight": 0.2348,
+      "intraday_weight": 0.2437,
+      "rf_accuracy": 0.5019,
       "xgb_accuracy": 0.5681,
       "lstm_accuracy": 0.4816
     },
@@ -107,27 +107,27 @@
       "lstm_accuracy": 0.5755
     },
     "TCS.NS": {
-      "rf_weight": 0.2451,
-      "xgb_weight": 0.2274,
-      "lstm_weight": 0.2756,
-      "intraday_weight": 0.2519,
-      "rf_accuracy": 0.4864,
+      "rf_weight": 0.2436,
+      "xgb_weight": 0.2279,
+      "lstm_weight": 0.2761,
+      "intraday_weight": 0.2524,
+      "rf_accuracy": 0.4825,
       "xgb_accuracy": 0.4514,
       "lstm_accuracy": 0.5469
     }
   },
   "market_regimes": {
     "NIFTY50": "TRENDING_UP",
-    "TATASTEEL.NS": "TRENDING_UP",
+    "TATASTEEL.NS": "TRENDING_DOWN",
     "SBIN.NS": "TRENDING_UP",
     "RELIANCE.NS": "TRENDING_UP",
     "HDFCBANK.NS": "TRENDING_UP",
     "ICICIBANK.NS": "TRENDING_UP",
-    "NTPC.NS": "RANGING",
+    "NTPC.NS": "TRENDING_UP",
     "POWERGRID.NS": "RANGING",
     "COALINDIA.NS": "RANGING",
-    "INFY.NS": "RANGING",
-    "TCS.NS": "TRENDING_UP"
+    "INFY.NS": "TRENDING_UP",
+    "TCS.NS": "RANGING"
   },
   "calibrations": [
     {
@@ -135,11 +135,11 @@
       "rf_brier_score": 0.2642,
       "xgb_brier_score": 0.3272,
       "rf_calibration_error": 0.2707,
-      "xgb_calibration_error": 0.178,
+      "xgb_calibration_error": 0.1781,
       "rf_reliable": true,
       "xgb_reliable": true,
       "rf_ece": 0.2707,
-      "xgb_ece": 0.178
+      "xgb_ece": 0.1781
     },
     {
       "symbol": "SBIN.NS",
@@ -154,95 +154,95 @@
     },
     {
       "symbol": "RELIANCE.NS",
-      "rf_brier_score": 0.255,
-      "xgb_brier_score": 0.2898,
+      "rf_brier_score": 0.2549,
+      "xgb_brier_score": 0.2894,
       "rf_calibration_error": 0.0685,
-      "xgb_calibration_error": 0.2079,
+      "xgb_calibration_error": 0.1966,
       "rf_reliable": true,
       "xgb_reliable": true,
       "rf_ece": 0.0685,
-      "xgb_ece": 0.2079
+      "xgb_ece": 0.1966
     },
     {
       "symbol": "HDFCBANK.NS",
-      "rf_brier_score": 0.2542,
-      "xgb_brier_score": 0.2882,
+      "rf_brier_score": 0.2543,
+      "xgb_brier_score": 0.2889,
       "rf_calibration_error": 0.0961,
-      "xgb_calibration_error": 0.2306,
+      "xgb_calibration_error": 0.231,
       "rf_reliable": true,
       "xgb_reliable": true,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.0961,
-      "xgb_ece": 0.2306
+      "xgb_ece": 0.231
     },
     {
       "symbol": "ICICIBANK.NS",
-      "rf_brier_score": 0.2699,
-      "xgb_brier_score": 0.3198,
+      "rf_brier_score": 0.2698,
+      "xgb_brier_score": 0.3228,
       "rf_calibration_error": 0.1615,
-      "xgb_calibration_error": 0.2255,
+      "xgb_calibration_error": 0.233,
       "rf_reliable": true,
       "xgb_reliable": true,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.1615,
-      "xgb_ece": 0.2255
+      "xgb_ece": 0.233
     },
     {
       "symbol": "NTPC.NS",
       "rf_brier_score": 0.2488,
-      "xgb_brier_score": 0.2946,
+      "xgb_brier_score": 0.2947,
       "rf_calibration_error": 0.0575,
-      "xgb_calibration_error": 0.1999,
+      "xgb_calibration_error": 0.1998,
       "rf_reliable": true,
       "xgb_reliable": true,
       "rf_ece": 0.0575,
-      "xgb_ece": 0.1999
+      "xgb_ece": 0.1998
     },
     {
       "symbol": "POWERGRID.NS",
-      "rf_brier_score": 0.2578,
-      "xgb_brier_score": 0.2875,
-      "rf_calibration_error": 0.1194,
-      "xgb_calibration_error": 0.1784,
+      "rf_brier_score": 0.2574,
+      "xgb_brier_score": 0.2874,
+      "rf_calibration_error": 0.1048,
+      "xgb_calibration_error": 0.1773,
       "rf_reliable": true,
       "xgb_reliable": true,
-      "rf_ece": 0.1194,
-      "xgb_ece": 0.1784
+      "rf_ece": 0.1048,
+      "xgb_ece": 0.1773
     },
     {
       "symbol": "COALINDIA.NS",
       "rf_brier_score": 0.2745,
-      "xgb_brier_score": 0.3347,
+      "xgb_brier_score": 0.3372,
       "rf_calibration_error": 0.2418,
-      "xgb_calibration_error": 0.2745,
+      "xgb_calibration_error": 0.2728,
       "rf_reliable": true,
       "xgb_reliable": true,
       "rf_ece": 0.2418,
-      "xgb_ece": 0.2745
+      "xgb_ece": 0.2728
     },
     {
       "symbol": "INFY.NS",
       "rf_brier_score": 0.2623,
-      "xgb_brier_score": 0.3016,
+      "xgb_brier_score": 0.3017,
       "rf_calibration_error": 0.2275,
-      "xgb_calibration_error": 0.1829,
+      "xgb_calibration_error": 0.183,
       "rf_reliable": true,
       "xgb_reliable": true,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.2275,
-      "xgb_ece": 0.1829
+      "xgb_ece": 0.183
     },
     {
       "symbol": "TCS.NS",
       "rf_brier_score": 0.2892,
-      "xgb_brier_score": 0.4122,
+      "xgb_brier_score": 0.4068,
       "rf_calibration_error": 0.2124,
-      "xgb_calibration_error": 0.3268,
+      "xgb_calibration_error": 0.325,
       "rf_reliable": true,
       "xgb_reliable": false,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.2124,
-      "xgb_ece": 0.3268
+      "xgb_ece": 0.325
     }
   ],
   "tuned_params": [
@@ -324,7 +324,7 @@
         "learning_rate": 0.03,
         "subsample": 0.7
       },
-      "xgb_precision": 0.579
+      "xgb_precision": 0.5813
     },
     {
       "symbol": "NTPC.NS",
@@ -388,7 +388,7 @@
         "learning_rate": 0.03,
         "subsample": 0.7
       },
-      "xgb_precision": 0.6664
+      "xgb_precision": 0.6682
     },
     {
       "symbol": "TCS.NS",
@@ -411,24 +411,23 @@
     "voter_stats": {},
     "recommended_weights": {},
     "total_decisions_analysed": 0,
-    "analysis_date": "2026-12-18 16:49"
+    "analysis_date": "2026-12-19 10:20"
   },
   "confidence_decay": {
     "decay_applied": false,
     "voter_states": {},
     "retrain_flags": [],
     "weight_changes": {},
-    "analysis_date": "2026-12-18 16:49"
+    "analysis_date": "2026-12-19 10:20"
   },
   "youtube_mood": {
-    "overall_mood": 0.5,
+    "overall_mood": 0.375,
     "stock_mentions": {},
     "trending_topics": [
       "Top 3 Things to Consider While Buying Term Insurance in 2027 | CA Rachana Ranade",
       "INDIA-US & EU Deals: Sectors in focus | CA Rachana Ranade | #shorts",
-      "INDIA-US & EU Deals: Sectors in focus | CA Rachana Ranade",
-      "\u20b97,500 Ki Ticket Par IndiGo Kitna Kamata Hai? #shorts",
-      "\u20b930,000 Mahine Ka Kharcha: Aap Kis State Mein Ameer Hain? #shorts"
+      "Price Wahi, Packet Chhota: Asli Mehngai Kitni? #shorts",
+      "\u20b97,500 Ki Ticket Par IndiGo Kitna Kamata Hai? #shorts"
     ],
     "channel_consensus": "bullish",
     "contrarian_signal": false
@@ -474,24 +473,24 @@
     },
     "global_cues": {
       "metrics": {
-        "SP500": 1.5094611530224944,
-        "DowJones": 1.7230039346621162,
-        "NASDAQ": 1.4322651316486141,
-        "Nikkei": 2.985970562601791,
-        "HangSeng": -0.3832096871281485,
-        "BrentCrude": -2.1191182782450113,
-        "Gold": -1.8395596185951657,
-        "USDINR": 0.21694788098054343
+        "SP500": 1.4552702532805442,
+        "DowJones": 1.2268600311550582,
+        "NASDAQ": 1.916447814835515,
+        "Nikkei": 1.1986599291010522,
+        "HangSeng": 0.612502742479623,
+        "BrentCrude": 0.40150899649044464,
+        "Gold": -1.5182400747026101,
+        "USDINR": 0.016144094266300514
       },
-      "score": 1.0
+      "score": 0.5775189087583524
     },
     "vix_analysis": {
-      "value": 13.392499923706055,
+      "value": 13.390000343322754,
       "classification": "Normal",
       "trend": "falling"
     },
-    "market_mood_score": 0.6000000000000001,
+    "market_mood_score": 0.431007563503341,
     "earnings_calendar": [],
-    "timestamp": "2026-12-18T22:15:09.691069+05:30"
+    "timestamp": "2026-12-19T15:47:44.824136+05:30"
   }
 }
