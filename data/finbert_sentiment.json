@@ -1,15 +1,15 @@
 {
   "stocks": {
     "TATASTEEL.NS": {
-      "overall": "neutral",
-      "positive": 1,
+      "overall": "positive",
+      "positive": 2,
       "negative": 1,
-      "neutral": 13,
+      "neutral": 12,
       "total": 15,
-      "avg_score": 0.0,
+      "avg_score": 0.0667,
       "details": [
         {
-          "text": "Stocks to Watch: Tata Motors PV, IndiGo, Tata Steel, Paytm, BSE, KEC International and More on 18 December 2026 - Kotak Neo",
+          "text": "India\u2019s Tata Steel scraps asset sale plan to APL Apollo after investor backlash - DD News",
           "label": "neutral",
           "score": 0.5
         },
@@ -39,11 +39,6 @@
           "score": 1.0
         },
         {
-          "text": "Stocks in news: L&T, UltraTech Cement, M&M, Tata Steel and Apollo Hospitals - The Economic Times",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
           "text": "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard",
           "label": "neutral",
           "score": 0.5
@@ -54,17 +49,7 @@
           "score": 0.5
         },
         {
-          "text": "Stocks to Watch Today: INOX India, KSH, Paras Defence - HDFC Sky",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel shares touch 52-week low; APL Apollo Tubes slides another 20% - Fortune India",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stocks to Watch Today, Dec 2: Tata Steel\u2019s \u20b928,000 Cr U-Turn, Paytm and More - NiftyTrader",
+          "text": "Stocks in news: L&T, UltraTech Cement, M&M, Tata Steel and Apollo Hospitals - The Economic Times",
           "label": "neutral",
           "score": 0.5
         },
@@ -74,14 +59,29 @@
           "score": 0.5
         },
         {
-          "text": "Stocks To Watch Today: Tata Steel, NALCO, NLC India, Karur Vysya Bank, PhysicsWallah, Indian Bank & More - NDTV Profit",
-          "label": "negative",
+          "text": "Tata Steel shares touch 52-week low; APL Apollo Tubes slides another 20% - Fortune India",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters",
+          "label": "positive",
           "score": 1.0
         },
         {
           "text": "Stocks to watch: Tata Steel, APL Apollo, Paytm, Emcure Pharma, Eicher, CESC - Business Standard",
           "label": "neutral",
           "score": 0.5
+        },
+        {
+          "text": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December - Livemint",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Stocks To Watch Today: Tata Steel, NALCO, NLC India, Karur Vysya Bank, PhysicsWallah, Indian Bank & More - NDTV Profit",
+          "label": "negative",
+          "score": 1.0
         }
       ],
       "method": "keyword",
@@ -91,20 +91,15 @@
     "SBIN.NS": {
       "overall": "negative",
       "positive": 1,
-      "negative": 7,
-      "neutral": 7,
+      "negative": 8,
+      "neutral": 6,
       "total": 15,
-      "avg_score": -0.4,
+      "avg_score": -0.4667,
       "details": [
         {
-          "text": "Weekly Recap: State Bank of India foreign cap may rise to 49% and bond issue gets AAA ratings - TradingView",
+          "text": "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra - Livemint",
           "label": "negative",
           "score": 1.0
-        },
-        {
-          "text": "SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "label": "neutral",
-          "score": 0.5
         },
         {
           "text": "Bank of India, SBI: PSU bank stocks rebound after recent sell-off; NIFTY PSU Bank index down 5% in 5 sessions - Upstox",
@@ -112,12 +107,7 @@
           "score": 1.0
         },
         {
-          "text": "Financial Services Stocks In 2026: BSE, ICICI Bank Lead Gains As Jio Financial, Muthoot Finance, SBI Cards Tumble - HDFC Sky",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice - Livemint",
+          "text": "Weekly Recap: State Bank of India foreign cap may rise to 49% and bond issue gets AAA ratings - TradingView",
           "label": "negative",
           "score": 1.0
         },
@@ -132,12 +122,12 @@
           "score": 1.0
         },
         {
-          "text": "Sun Pharma, Nestle India, HCL Tech, SBI top gainers and losers on Nifty and Sensex on Wednesday - The Economic Times",
-          "label": "neutral",
-          "score": 0.5
+          "text": "Financial Services Stocks In 2026: BSE, ICICI Bank Lead Gains As Jio Financial, Muthoot Finance, SBI Cards Tumble - HDFC Sky",
+          "label": "negative",
+          "score": 1.0
         },
         {
-          "text": "SBI Funds Management Ltd Share Price Today,, SBIFUNDS Share Price NSE, BSE - Business Today",
+          "text": "SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live NSE/BSE - CNBC TV18",
           "label": "neutral",
           "score": 0.5
         },
@@ -147,9 +137,19 @@
           "score": 1.0
         },
         {
+          "text": "Sun Pharma, Nestle India, HCL Tech, SBI top gainers and losers on Nifty and Sensex on Wednesday - The Economic Times",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
           "text": "SBI share price: Brokerages retain Buy ratings after Q2 results - BusinessLine",
           "label": "positive",
           "score": 1.0
+        },
+        {
+          "text": "SBI Funds Management Ltd Share Price Today,, SBIFUNDS Share Price NSE, BSE - Business Today",
+          "label": "neutral",
+          "score": 0.5
         },
         {
           "text": "SBI Share Price: Stock Gains 1% as Management Retains 14\u201315% Loan Growth Guidance - India Infoline",
@@ -157,12 +157,12 @@
           "score": 0.5
         },
         {
-          "text": "SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook - Moneycontrol.com",
-          "label": "neutral",
-          "score": 0.5
+          "text": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice - Livemint",
+          "label": "negative",
+          "score": 1.0
         },
         {
-          "text": "SBI has told the stock exchanges about its data breach, but not the customers whose data was leaked - Internet Freedom Foundation (IFF)",
+          "text": "SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook - Moneycontrol.com",
           "label": "neutral",
           "score": 0.5
         },
@@ -190,11 +190,6 @@
           "score": 0.5
         },
         {
-          "text": "IT, Reliance lead decline as Indian shares fall after US rate hike - Reuters",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
           "text": "BNP Paribas India cuts RIL stock target price to Rs 1,800; maintains outperform - Business Standard",
           "label": "neutral",
           "score": 0.5
@@ -205,22 +200,17 @@
           "score": 0.5
         },
         {
-          "text": "Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month - Kotak Neo",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
           "text": "Reliance\u2019s $19 Billion Rally Keeps India Stock Bulls in the Game - Bloomberg",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "Indian billionaire Mukesh Ambani's Reliance to hold $215 million Network18 stake directly - Billionaires.Africa",
-          "label": "negative",
-          "score": 1.0
+          "text": "Reliance Industries Shares Fall 2% After Jio Platforms Listing; Q2 Results on October 30 - India Infoline",
+          "label": "neutral",
+          "score": 0.5
         },
         {
-          "text": "Reliance Industries Shares Fall 2% After Jio Platforms Listing; Q2 Results on October 30 - India Infoline",
+          "text": "India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook - Reuters",
           "label": "neutral",
           "score": 0.5
         },
@@ -230,12 +220,22 @@
           "score": 0.5
         },
         {
-          "text": "INDIA STOCKS-IT, Reliance lead decline as Indian shares fall after US rate hike - bfsi.economictimes.indiatimes.com",
+          "text": "Reliance Industries confirms participation at J.P. Morgan India Conference - scanx.trade",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "Stocks To Watch Today: Oil India, Reliance Industries, Tata Motors PV, Jio Financial Services And Vedanta Aluminium - NDTV Profit",
+          "text": "Why Reliance Industries shares plunged 3%? \u20b964,800 crore wiped out in a day! What\u2019s next for RIL shareholders? - Livemint",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "Reliance Industries Share Price Dips After Rally Despite Record Q2 FY27 Profit Of \u20b929,550 Crore - Kotak Neo",
+          "label": "neutral",
+          "score": 0.5
+        },
+        {
+          "text": "INDIA STOCKS-IT, Reliance lead decline as Indian shares fall after US rate hike - bfsi.economictimes.indiatimes.com",
           "label": "neutral",
           "score": 0.5
         },
@@ -250,14 +250,14 @@
           "score": 0.5
         },
         {
-          "text": "India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook - Reuters",
+          "text": "Indian shares fall as IT, Reliance drag; losses deepen in closing auction - Reuters",
           "label": "neutral",
           "score": 0.5
         },
         {
-          "text": "Reliance Industries Share Price Rallies 3%: What's Driving the Stock Higher? - India Infoline",
-          "label": "neutral",
-          "score": 0.5
+          "text": "ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",
+          "label": "negative",
+          "score": 1.0
         }
       ],
       "method": "keyword",
@@ -268,10 +268,10 @@
   "market_sentiment": -0.1556,
   "market_label": "NEUTRAL",
   "total_headlines": 45,
-  "positive": 2,
-  "negative": 9,
-  "neutral": 34,
+  "positive": 3,
+  "negative": 10,
+  "neutral": 32,
   "finbert_available": false,
   "method": "keyword",
-  "timestamp": "2026-12-21 16:01:46 IST"
+  "timestamp": "2026-12-22 15:39:00 IST"
 }
