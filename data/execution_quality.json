@@ -1,8 +1,8 @@
 {
   "trades_analysed": 6,
-  "avg_timing_score": 0.6,
-  "avg_slippage_bps": 537.17,
-  "total_slippage_cost": 633.26,
+  "avg_timing_score": 0.0,
+  "avg_slippage_bps": 611.55,
+  "total_slippage_cost": 742.78,
   "overall_grade": "D",
   "grade_distribution": {
     "A": 0,
@@ -12,7 +12,7 @@
     "F": 6,
     "N/A": 0
   },
-  "best_timing": 3.2,
+  "best_timing": 0,
   "worst_timing": 0,
   "improvement_tip": "Entries are consistently near day-highs. Consider waiting for pullbacks or using limit orders.",
   "trade_details": [
@@ -21,11 +21,11 @@
       "entry_price": 2617.199951171875,
       "entry_time": "11:01",
       "day_low": 2469.8,
-      "day_high": 2612.3,
-      "vwap_estimate": 2529.58,
+      "day_high": 2559.8,
+      "vwap_estimate": 2510.49,
       "timing_score": 0,
-      "slippage_bps": 346.38,
-      "slippage_rupees": 90.65,
+      "slippage_bps": 425.05,
+      "slippage_rupees": 111.24,
       "grade": "F"
     },
     {
@@ -33,11 +33,11 @@
       "entry_price": 2614.60009765625,
       "entry_time": "11:07",
       "day_low": 2469.8,
-      "day_high": 2612.3,
-      "vwap_estimate": 2529.58,
+      "day_high": 2559.8,
+      "vwap_estimate": 2510.49,
       "timing_score": 0,
-      "slippage_bps": 336.1,
-      "slippage_rupees": 87.88,
+      "slippage_bps": 414.7,
+      "slippage_rupees": 108.43,
       "grade": "F"
     },
     {
@@ -45,11 +45,11 @@
       "entry_price": 2612.89990234375,
       "entry_time": "11:10",
       "day_low": 2469.8,
-      "day_high": 2612.3,
-      "vwap_estimate": 2529.58,
+      "day_high": 2559.8,
+      "vwap_estimate": 2510.49,
       "timing_score": 0,
-      "slippage_bps": 329.38,
-      "slippage_rupees": 86.06,
+      "slippage_bps": 407.92,
+      "slippage_rupees": 106.59,
       "grade": "F"
     },
     {
@@ -57,11 +57,11 @@
       "entry_price": 2611.699951171875,
       "entry_time": "11:12",
       "day_low": 2469.8,
-      "day_high": 2612.3,
-      "vwap_estimate": 2529.58,
-      "timing_score": 0.4,
-      "slippage_bps": 324.64,
-      "slippage_rupees": 84.79,
+      "day_high": 2559.8,
+      "vwap_estimate": 2510.49,
+      "timing_score": 0,
+      "slippage_bps": 403.14,
+      "slippage_rupees": 105.29,
       "grade": "F"
     },
     {
@@ -69,11 +69,11 @@
       "entry_price": 2607.699951171875,
       "entry_time": "11:17",
       "day_low": 2469.8,
-      "day_high": 2612.3,
-      "vwap_estimate": 2529.58,
-      "timing_score": 3.2,
-      "slippage_bps": 308.82,
-      "slippage_rupees": 80.53,
+      "day_high": 2559.8,
+      "vwap_estimate": 2510.49,
+      "timing_score": 0,
+      "slippage_bps": 387.21,
+      "slippage_rupees": 100.97,
       "grade": "F"
     },
     {
@@ -81,13 +81,13 @@
       "entry_price": 1288.9000244140625,
       "entry_time": "11:22",
       "day_low": 1088.2,
-      "day_high": 1155.0,
-      "vwap_estimate": 1113.26,
+      "day_high": 1132.7,
+      "vwap_estimate": 1108.13,
       "timing_score": 0,
-      "slippage_bps": 1577.72,
-      "slippage_rupees": 203.35,
+      "slippage_bps": 1631.28,
+      "slippage_rupees": 210.26,
       "grade": "F"
     }
   ],
-  "timestamp": "2026-12-22 15:39:08 IST"
+  "timestamp": "2026-12-23 15:28:27 IST"
 }
