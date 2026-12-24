@@ -2,67 +2,67 @@
   "chains": {
     "TATASTEEL.NS": {
       "symbol": "TATASTEEL",
-      "spot": 159.14999389648438,
+      "spot": 158.41000366210938,
       "source": "BLACK_SCHOLES",
       "atm_put": {
         "source": "BLACK_SCHOLES",
         "strike": 150,
-        "premium": 1.13,
+        "premium": 1.29,
         "iv": 0.25,
-        "delta": -0.1437,
-        "gamma": 0.022558,
-        "theta": -0.0532,
-        "vega": 0.1174,
+        "delta": -0.1592,
+        "gamma": 0.024035,
+        "theta": -0.0564,
+        "vega": 0.1239,
         "lot_size": 850,
-        "total_cost": 960.4999999999999
+        "total_cost": 1096.5
       },
       "pcr": 1.0,
       "sentiment": "NEUTRAL",
-      "timestamp": "2026-12-23 15:28:23 IST"
+      "timestamp": "2026-12-24 15:47:06 IST"
     },
     "SBIN.NS": {
       "symbol": "SBIN",
-      "spot": 1086.4000244140625,
+      "spot": 1092.0,
       "source": "BLACK_SCHOLES",
       "atm_put": {
         "source": "BLACK_SCHOLES",
         "strike": 1050,
-        "premium": 15.69,
+        "premium": 13.7,
         "iv": 0.25,
-        "delta": -0.2418,
-        "gamma": 0.004316,
-        "theta": -0.4857,
-        "vega": 1.0466,
+        "delta": -0.2187,
+        "gamma": 0.004106,
+        "theta": -0.4642,
+        "vega": 1.0061,
         "lot_size": 750,
-        "total_cost": 11767.5
+        "total_cost": 10275.0
       },
       "pcr": 1.0,
       "sentiment": "NEUTRAL",
-      "timestamp": "2026-12-23 15:28:24 IST"
+      "timestamp": "2026-12-24 15:47:07 IST"
     },
     "RELIANCE.NS": {
       "symbol": "RELIANCE",
-      "spot": 1230.0999755859375,
+      "spot": 1228.800048828125,
       "source": "BLACK_SCHOLES",
       "atm_put": {
         "source": "BLACK_SCHOLES",
         "strike": 1200,
-        "premium": 22.84,
+        "premium": 23.47,
         "iv": 0.25,
-        "delta": -0.2879,
-        "gamma": 0.004078,
-        "theta": -0.5955,
-        "vega": 1.268,
+        "delta": -0.2935,
+        "gamma": 0.00411,
+        "theta": -0.5997,
+        "vega": 1.275,
         "lot_size": 250,
-        "total_cost": 5710.0
+        "total_cost": 5867.5
       },
       "pcr": 1.0,
       "sentiment": "NEUTRAL",
-      "timestamp": "2026-12-23 15:28:24 IST"
+      "timestamp": "2026-12-24 15:47:08 IST"
     }
   },
   "nse_live": 0,
   "bs_fallback": 3,
   "total": 3,
-  "timestamp": "2026-12-23 15:28:24 IST"
+  "timestamp": "2026-12-24 15:47:08 IST"
 }
