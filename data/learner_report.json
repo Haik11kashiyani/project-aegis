@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 17:43",
+  "generated_at": "2026-12-25 17:41",
   "model_health": "DEGRADED",
   "trading_allowed": true,
   "unhealthy_reasons": [
@@ -16,7 +16,7 @@
     "best_stocks": [],
     "worst_stocks": [],
     "optimal_confidence": 0.65,
-    "analysis_date": "2026-12-24 17:40"
+    "analysis_date": "2026-12-25 17:37"
   },
   "risk_params": {
     "recommended_atr_stop": 1.5,
@@ -64,12 +64,12 @@
       "lstm_accuracy": 0.5755
     },
     "ICICIBANK.NS": {
-      "rf_weight": 0.2578,
-      "xgb_weight": 0.2559,
-      "lstm_weight": 0.2426,
-      "intraday_weight": 0.2436,
+      "rf_weight": 0.2564,
+      "xgb_weight": 0.2601,
+      "lstm_weight": 0.2412,
+      "intraday_weight": 0.2422,
       "rf_accuracy": 0.5292,
-      "xgb_accuracy": 0.5253,
+      "xgb_accuracy": 0.537,
       "lstm_accuracy": 0.498
     },
     "NTPC.NS": {
@@ -91,13 +91,13 @@
       "lstm_accuracy": 0.4857
     },
     "COALINDIA.NS": {
-      "rf_weight": 0.2547,
-      "xgb_weight": 0.2547,
-      "lstm_weight": 0.2407,
-      "intraday_weight": 0.2499,
+      "rf_weight": 0.2501,
+      "xgb_weight": 0.2501,
+      "lstm_weight": 0.2544,
+      "intraday_weight": 0.2454,
       "rf_accuracy": 0.5097,
       "xgb_accuracy": 0.5097,
-      "lstm_accuracy": 0.4816
+      "lstm_accuracy": 0.5184
     },
     "INFY.NS": {
       "rf_weight": 0.2642,
@@ -120,11 +120,11 @@
   },
   "market_regimes": {
     "NIFTY50": "TRENDING_UP",
-    "TATASTEEL.NS": "TRENDING_DOWN",
+    "TATASTEEL.NS": "TRENDING_UP",
     "SBIN.NS": "TRENDING_UP",
     "RELIANCE.NS": "RANGING",
     "HDFCBANK.NS": "TRENDING_UP",
-    "ICICIBANK.NS": "TRENDING_UP",
+    "ICICIBANK.NS": "RANGING",
     "NTPC.NS": "TRENDING_UP",
     "POWERGRID.NS": "RANGING",
     "COALINDIA.NS": "RANGING",
@@ -158,14 +158,13 @@
     {
       "symbol": "RELIANCE.NS",
       "rf_brier_score": 0.2557,
-      "xgb_brier_score": 0.3079,
+      "xgb_brier_score": 0.3014,
       "rf_calibration_error": 0.0993,
-      "xgb_calibration_error": 0.2195,
+      "xgb_calibration_error": 0.2051,
       "rf_reliable": true,
       "xgb_reliable": true,
-      "xgb_weight_penalty": 0.5,
       "rf_ece": 0.0993,
-      "xgb_ece": 0.2195
+      "xgb_ece": 0.2051
     },
     {
       "symbol": "HDFCBANK.NS",
@@ -182,25 +181,25 @@
     {
       "symbol": "ICICIBANK.NS",
       "rf_brier_score": 0.271,
-      "xgb_brier_score": 0.3257,
+      "xgb_brier_score": 0.3259,
       "rf_calibration_error": 0.207,
-      "xgb_calibration_error": 0.1802,
+      "xgb_calibration_error": 0.1803,
       "rf_reliable": true,
       "xgb_reliable": true,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.207,
-      "xgb_ece": 0.1802
+      "xgb_ece": 0.1803
     },
     {
       "symbol": "NTPC.NS",
       "rf_brier_score": 0.2499,
-      "xgb_brier_score": 0.2942,
+      "xgb_brier_score": 0.2946,
       "rf_calibration_error": 0.0447,
-      "xgb_calibration_error": 0.1927,
+      "xgb_calibration_error": 0.1923,
       "rf_reliable": true,
       "xgb_reliable": true,
       "rf_ece": 0.0447,
-      "xgb_ece": 0.1927
+      "xgb_ece": 0.1923
     },
     {
       "symbol": "POWERGRID.NS",
@@ -240,14 +239,14 @@
     {
       "symbol": "TCS.NS",
       "rf_brier_score": 0.2902,
-      "xgb_brier_score": 0.4062,
+      "xgb_brier_score": 0.4045,
       "rf_calibration_error": 0.1724,
-      "xgb_calibration_error": 0.197,
+      "xgb_calibration_error": 0.2007,
       "rf_reliable": true,
       "xgb_reliable": true,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.1724,
-      "xgb_ece": 0.197
+      "xgb_ece": 0.2007
     }
   ],
   "tuned_params": [
@@ -338,7 +337,7 @@
         "max_depth": 10,
         "min_samples_split": 50
       },
-      "rf_precision": 0.5084,
+      "rf_precision": 0.5062,
       "xgb_params": {
         "n_estimators": 150,
         "max_depth": 4,
@@ -409,31 +408,31 @@
         "learning_rate": 0.03,
         "subsample": 0.7
       },
-      "xgb_precision": 0.503
+      "xgb_precision": 0.5086
     }
   ],
   "voter_accuracy": {
     "voter_stats": {},
     "recommended_weights": {},
     "total_decisions_analysed": 0,
-    "analysis_date": "2026-12-24 17:43"
+    "analysis_date": "2026-12-25 17:41"
   },
   "confidence_decay": {
     "decay_applied": false,
     "voter_states": {},
     "retrain_flags": [],
     "weight_changes": {},
-    "analysis_date": "2026-12-24 17:43"
+    "analysis_date": "2026-12-25 17:41"
   },
   "youtube_mood": {
-    "overall_mood": -0.08333333333333333,
+    "overall_mood": 0.0,
     "stock_mentions": {},
     "trending_topics": [
+      "1 in 5 Demat Accounts in India Are on This App: Key Things to Know | CA Rachana Ranade | #shorts",
+      "Ready to Move in OR Under construction Property? Which is Better? | CA Rachana Ranade",
       "What's going on in Pharma & Healthcare Sector? | CA Rachana Ranade | #shorts",
       "What's going on in Pharma & Healthcare Sector? | CA Rachana Ranade",
-      "IREDA Stock Jumps After 6-Day Fall: What could be the reason? | CA Rachana Ranade | #shorts",
-      "\u20b96,000 Bache: Poore SIP Mein Ya Emergency Fund Bhi? #shorts",
-      "How I\u2019d Invest My Salary in 2027 at \u20b930K, \u20b975K and \u20b91.5 Lakh a Month"
+      "Market outlook for 2027 (best investments!)"
     ],
     "channel_consensus": "mixed",
     "contrarian_signal": false
@@ -479,24 +478,24 @@
     },
     "global_cues": {
       "metrics": {
-        "SP500": 0.6514903502702825,
-        "DowJones": 0.813626985167675,
-        "NASDAQ": 0.5770580767841754,
-        "Nikkei": -1.3390008708355372,
-        "HangSeng": 1.6320263346648969,
-        "BrentCrude": -2.5482682284664024,
-        "Gold": 0.7599623958947997,
-        "USDINR": 0.084858520462576
+        "SP500": 0.7114001711992785,
+        "DowJones": 0.8635363422288199,
+        "NASDAQ": 0.6320256502857471,
+        "Nikkei": 0.6956564285388438,
+        "HangSeng": 0.4599551498992857,
+        "BrentCrude": 0.16547327452176996,
+        "Gold": 0.776539345528265,
+        "USDINR": 0.08723980074123838
       },
-      "score": 0.5987886177825944
+      "score": 0.2939884228886844
     },
     "vix_analysis": {
-      "value": 12.654999732971191,
+      "value": 12.65999984741211,
       "classification": "Low volatility (safe)",
       "trend": "falling"
     },
-    "market_mood_score": 0.4395154471130378,
+    "market_mood_score": 0.31759536915547376,
     "earnings_calendar": [],
-    "timestamp": "2026-12-24T23:10:45.460509+05:30"
+    "timestamp": "2026-12-25T23:07:56.779998+05:30"
   }
 }

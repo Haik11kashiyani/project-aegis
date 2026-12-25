@@ -36,12 +36,12 @@
     "lstm_accuracy": 0.5755
   },
   "ICICIBANK.NS": {
-    "rf_weight": 0.2578,
-    "xgb_weight": 0.2559,
-    "lstm_weight": 0.2426,
-    "intraday_weight": 0.2436,
+    "rf_weight": 0.2564,
+    "xgb_weight": 0.2601,
+    "lstm_weight": 0.2412,
+    "intraday_weight": 0.2422,
     "rf_accuracy": 0.5292,
-    "xgb_accuracy": 0.5253,
+    "xgb_accuracy": 0.537,
     "lstm_accuracy": 0.498
   },
   "NTPC.NS": {
@@ -63,13 +63,13 @@
     "lstm_accuracy": 0.4857
   },
   "COALINDIA.NS": {
-    "rf_weight": 0.2547,
-    "xgb_weight": 0.2547,
-    "lstm_weight": 0.2407,
-    "intraday_weight": 0.2499,
+    "rf_weight": 0.2501,
+    "xgb_weight": 0.2501,
+    "lstm_weight": 0.2544,
+    "intraday_weight": 0.2454,
     "rf_accuracy": 0.5097,
     "xgb_accuracy": 0.5097,
-    "lstm_accuracy": 0.4816
+    "lstm_accuracy": 0.5184
   },
   "INFY.NS": {
     "rf_weight": 0.2642,
