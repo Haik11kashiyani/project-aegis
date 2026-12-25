@@ -1,277 +1,46 @@
 {
   "stocks": {
     "TATASTEEL.NS": {
-      "overall": "positive",
-      "positive": 2,
+      "overall": "neutral",
+      "positive": 0,
       "negative": 0,
-      "neutral": 13,
-      "total": 15,
-      "avg_score": 0.1333,
-      "details": [
-        {
-          "text": "Tata Steel: Caught Between Upstream And Downstream - BusinessLine",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel, SAIL to Hindalco: 6 metal stocks eyeing India\u2019s $24 billion shipbuilding push - The Financial Express",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel Stock And 2 Indian Metals Plays With Lower Tariff Exposure - Simply Wall St",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel Share Price Rises 2.15%: India Operations, Q2 Results and Brokerage Outlook - India Infoline",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound? - Livemint",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition - Kotak Neo",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stock Picks Today: Tata Steel, Coal India, HAL, Abbott India And More On Brokerages' Radar - NDTV Profit",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Tata Steel dips 1.5% after 5-day rally; brokerages stay upbeat on India biz - Business Standard",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stocks to watch, Dec 1: BPCL, Tata Steel, APL Apollo Tubes, Tata Chemicals, auto stocks, Indigo Paints - Upstox",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "India\u2019s Tata Steel scraps asset sale plan to APL Apollo after investor backlash - DD News",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters",
-          "label": "positive",
-          "score": 1.0
-        },
-        {
-          "text": "Tata Steel calls off Rs 28,000-cr deal with APL Apollo - Forbes India",
-          "label": "positive",
-          "score": 1.0
-        },
-        {
-          "text": "Stocks in news: Tata Steel, TVS Motor, IEX, Sky Gold, Paras Defence and Dr Reddy\u2019s Labs - The Economic Times",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stocks to Watch Today, Dec 2: Tata Steel\u2019s \u20b928,000 Cr U-Turn, Paytm and More - NiftyTrader",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December - Livemint",
-          "label": "neutral",
-          "score": 0.5
-        }
-      ],
+      "neutral": 0,
+      "avg_score": 0.0,
+      "details": [],
       "method": "keyword",
       "symbol": "TATASTEEL.NS",
-      "headline_count": 15
+      "headline_count": 0
     },
     "SBIN.NS": {
-      "overall": "negative",
-      "positive": 1,
-      "negative": 7,
-      "neutral": 7,
-      "total": 15,
-      "avg_score": -0.4,
-      "details": [
-        {
-          "text": "SBI Funds Mgt Share Price, SBI Funds Mgt Stock Price, SBI Funds Management Ltd. Stock Price, Share Price, Live BSE/NSE, SBI Funds Management Ltd. Bids Offers. Buy/Sell SBI Funds Management Ltd. news &",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Nifty Bank Falls Nearly 200 Points on Wednesday; SBI Stock Price Edges Lower While Axis Bank Gains - Kotak Neo",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "Indian Bank is the best all-round PSU lender, says expert; how it compares with SBI and Bank of Maharashtra - Livemint",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBI Funds Management Ltd Share Price Today,, SBIFUNDS Share Price NSE, BSE - Business Today",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Weekly Recap: State Bank of India foreign cap may rise to 49% and bond issue gets AAA ratings - TradingView",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "State Bank Of India Share Price Declines; SBI Valuation - Univest",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBI trades firm in down market, stock up 16% in Nov; brokerages stay upbeat - Business Standard",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Financial Services Stocks In 2026: BSE, ICICI Bank Lead Gains As Jio Financial, Muthoot Finance, SBI Cards Tumble - HDFC Sky",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBI Funds Management Ltd. Share Price Today - SBI Funds Management Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Bank of India, SBI: PSU bank stocks rebound after recent sell-off; NIFTY PSU Bank index down 5% in 5 sessions - Upstox",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBI share price: Brokerages retain Buy ratings after Q2 results - BusinessLine",
-          "label": "positive",
-          "score": 1.0
-        },
-        {
-          "text": "State Bank Of India (NSEI:SBIN) Stock Could Be 28% Overvalued On Excess Returns - Simply Wall St",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "SBI Share Price: Stock Gains 1% as Management Retains 14\u201315% Loan Growth Guidance - India Infoline",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "SBI has told the stock exchanges about its data breach, but not the customers whose data was leaked - Internet Freedom Foundation (IFF)",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "SBI share price target: Jefferies, Motilal, others see up to 34% upside in state lender. Buy, sell or hold - The Economic Times",
-          "label": "neutral",
-          "score": 0.5
-        }
-      ],
+      "overall": "neutral",
+      "positive": 0,
+      "negative": 0,
+      "neutral": 0,
+      "avg_score": 0.0,
+      "details": [],
       "method": "keyword",
       "symbol": "SBIN.NS",
-      "headline_count": 15
+      "headline_count": 0
     },
     "RELIANCE.NS": {
-      "overall": "negative",
+      "overall": "neutral",
       "positive": 0,
-      "negative": 2,
-      "neutral": 13,
-      "total": 15,
-      "avg_score": -0.1333,
-      "details": [
-        {
-          "text": "Top 4 Nifty 50 stocks to watch in 2027: Infosys, ICICI, Reliance, Jio Financial - Invezz",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance in 2027: Can green energy and artificial intelligence unlock the next big stock market rally? - The Economic Times",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Indian billionaire Mukesh Ambani's Reliance buys 50.94% of Network18 for $191 million - Billionaires.Africa",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "Reliance slips 3%, trades lower for third day; down 8% thus far in December - Business Standard",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Stock Picks Today: Dr. Reddy's, HAL, Reliance Industries, Premier Energies, And More On Brokerages' Radar - NDTV Profit",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited - Facebook",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance shares slide over 3%, extend losses for 4th straight day - ET EnergyWorld",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month - Kotak Neo",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance Industries confirms participation at J.P. Morgan India Conference - scanx.trade",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "India's Reliance posts best day in over six years as oil business, Jio Platforms lift outlook - Reuters",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Reliance\u2019s $19 Billion Rally Keeps India Stock Bulls in the Game - Bloomberg",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "Why Reliance Industries shares plunged 3%? \u20b964,800 crore wiped out in a day! What\u2019s next for RIL shareholders? - Livemint",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "RIL's Jio IPO: Billionaire Mukesh Ambani's firm launches India's biggest share sale - BBC",
-          "label": "neutral",
-          "score": 0.5
-        },
-        {
-          "text": "ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",
-          "label": "negative",
-          "score": 1.0
-        },
-        {
-          "text": "RIL stock down 9% from Nov high; Brokerages turn cautious; what charts say? - Business Standard",
-          "label": "neutral",
-          "score": 0.5
-        }
-      ],
+      "negative": 0,
+      "neutral": 0,
+      "avg_score": 0.0,
+      "details": [],
       "method": "keyword",
       "symbol": "RELIANCE.NS",
-      "headline_count": 15
+      "headline_count": 0
     }
   },
-  "market_sentiment": -0.1333,
+  "market_sentiment": 0.0,
   "market_label": "NEUTRAL",
-  "total_headlines": 45,
-  "positive": 3,
-  "negative": 9,
-  "neutral": 33,
+  "total_headlines": 0,
+  "positive": 0,
+  "negative": 0,
+  "neutral": 0,
   "finbert_available": false,
   "method": "keyword",
-  "timestamp": "2026-12-24 15:47:04 IST"
+  "timestamp": "2026-12-25 15:57:25 IST"
 }

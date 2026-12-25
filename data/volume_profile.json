@@ -5,7 +5,7 @@
       "current_price": 158.41000366210938,
       "vwap": {
         "vwap": 170.7,
-        "upper_1sd": 179.74,
+        "upper_1sd": 179.75,
         "lower_1sd": 161.65,
         "upper_2sd": 188.79,
         "lower_2sd": 152.6,
@@ -15,19 +15,19 @@
         "poc": 163.04,
         "value_area_high": 185.68,
         "value_area_low": 158.92,
-        "total_volume": 1747294053.0,
+        "total_volume": 1746862454.0,
         "histogram": [
           {
             "price": 158.92,
-            "volume": 158902507.0,
-            "pct": 9.09,
+            "volume": 158470908.0,
+            "pct": 9.07,
             "is_poc": false,
             "in_value_area": true
           },
           {
             "price": 159.95,
             "volume": 32407864.0,
-            "pct": 1.85,
+            "pct": 1.86,
             "is_poc": false,
             "in_value_area": false
           },
@@ -48,14 +48,14 @@
           {
             "price": 163.04,
             "volume": 281522257.0,
-            "pct": 16.11,
+            "pct": 16.12,
             "is_poc": true,
             "in_value_area": true
           },
           {
             "price": 164.07,
             "volume": 65080778.0,
-            "pct": 3.72,
+            "pct": 3.73,
             "is_poc": false,
             "in_value_area": true
           },
@@ -104,7 +104,7 @@
           {
             "price": 171.27,
             "volume": 84830543.0,
-            "pct": 4.85,
+            "pct": 4.86,
             "is_poc": false,
             "in_value_area": true
           },
@@ -231,35 +231,35 @@
         "bins": 30
       },
       "volume_delta": {
-        "total_buy_volume": 804840914.0,
-        "total_sell_volume": 942453139.0,
-        "delta": -137612225.0,
+        "total_buy_volume": 804721024.0,
+        "total_sell_volume": 942141430.0,
+        "delta": -137420405.0,
         "pressure": "SELL",
-        "strength_pct": 7.88,
-        "recent_delta_5bar": -7160133.0,
+        "strength_pct": 7.87,
+        "recent_delta_5bar": -6968313.0,
         "recent_pressure": "SELL"
       },
       "above_vwap": false,
       "vwap_distance_pct": -7.2,
       "in_value_area": "False",
-      "timestamp": "2026-12-24 15:47:04 IST"
+      "timestamp": "2026-12-25 15:57:25 IST"
     },
     "SBIN.NS": {
       "symbol": "SBIN.NS",
       "current_price": 1092.0,
       "vwap": {
         "vwap": 1051.62,
-        "upper_1sd": 1127.2,
-        "lower_1sd": 976.05,
+        "upper_1sd": 1127.19,
+        "lower_1sd": 976.04,
         "upper_2sd": 1202.77,
-        "lower_2sd": 900.48,
-        "std": 75.57
+        "lower_2sd": 900.47,
+        "std": 75.58
       },
       "volume_profile": {
         "poc": 958.76,
         "value_area_high": 1146.34,
         "value_area_low": 943.75,
-        "total_volume": 762642133.0,
+        "total_volume": 762511559.0,
         "histogram": [
           {
             "price": 943.75,
@@ -396,8 +396,8 @@
           },
           {
             "price": 1086.31,
-            "volume": 27536494.0,
-            "pct": 3.61,
+            "volume": 27405920.0,
+            "pct": 3.59,
             "is_poc": false,
             "in_value_area": true
           },
@@ -425,7 +425,7 @@
           {
             "price": 1116.33,
             "volume": 28785309.0,
-            "pct": 3.77,
+            "pct": 3.78,
             "is_poc": false,
             "in_value_area": true
           },
@@ -475,35 +475,35 @@
         "bins": 30
       },
       "volume_delta": {
-        "total_buy_volume": 422198310.0,
-        "total_sell_volume": 340443823.0,
-        "delta": 81754487.0,
+        "total_buy_volume": 422116549.0,
+        "total_sell_volume": 340395010.0,
+        "delta": 81721539.0,
         "pressure": "BUY",
         "strength_pct": 10.72,
-        "recent_delta_5bar": 25030012.0,
+        "recent_delta_5bar": 24997064.0,
         "recent_pressure": "BUY"
       },
       "above_vwap": true,
       "vwap_distance_pct": 3.84,
       "in_value_area": "True",
-      "timestamp": "2026-12-24 15:47:04 IST"
+      "timestamp": "2026-12-25 15:57:25 IST"
     },
     "RELIANCE.NS": {
       "symbol": "RELIANCE.NS",
       "current_price": 1228.800048828125,
       "vwap": {
-        "vwap": 1272.46,
-        "upper_1sd": 1343.47,
+        "vwap": 1272.47,
+        "upper_1sd": 1343.49,
         "lower_1sd": 1201.45,
-        "upper_2sd": 1414.49,
-        "lower_2sd": 1130.44,
-        "std": 71.01
+        "upper_2sd": 1414.51,
+        "lower_2sd": 1130.43,
+        "std": 71.02
       },
       "volume_profile": {
         "poc": 1296.95,
         "value_area_high": 1368.41,
         "value_area_low": 1161.97,
-        "total_volume": 1043064966.0,
+        "total_volume": 1042815319.0,
         "histogram": [
           {
             "price": 1161.97,
@@ -563,8 +563,8 @@
           },
           {
             "price": 1225.49,
-            "volume": 9095754.0,
-            "pct": 0.87,
+            "volume": 8846107.0,
+            "pct": 0.85,
             "is_poc": false,
             "in_value_area": false
           },
@@ -719,22 +719,22 @@
         "bins": 30
       },
       "volume_delta": {
-        "total_buy_volume": 576875601.0,
-        "total_sell_volume": 466189365.0,
-        "delta": 110686236.0,
+        "total_buy_volume": 576760683.0,
+        "total_sell_volume": 466054636.0,
+        "delta": 110706047.0,
         "pressure": "BUY",
-        "strength_pct": 10.61,
-        "recent_delta_5bar": 2395817.0,
+        "strength_pct": 10.62,
+        "recent_delta_5bar": 2415628.0,
         "recent_pressure": "BUY"
       },
       "above_vwap": false,
       "vwap_distance_pct": -3.43,
       "in_value_area": "True",
-      "timestamp": "2026-12-24 15:47:04 IST"
+      "timestamp": "2026-12-25 15:57:25 IST"
     }
   },
   "market_pressure": "BUY",
   "buy_pressure_count": 2,
   "sell_pressure_count": 1,
-  "timestamp": "2026-12-24 15:47:04 IST"
+  "timestamp": "2026-12-25 15:57:25 IST"
 }
