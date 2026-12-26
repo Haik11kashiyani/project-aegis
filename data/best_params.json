@@ -86,7 +86,7 @@
       "max_depth": 10,
       "min_samples_split": 50
     },
-    "rf_precision": 0.5062,
+    "rf_precision": 0.5084,
     "xgb_params": {
       "n_estimators": 150,
       "max_depth": 4,
@@ -157,6 +157,6 @@
       "learning_rate": 0.03,
       "subsample": 0.7
     },
-    "xgb_precision": 0.5086
+    "xgb_precision": 0.503
   }
 ]

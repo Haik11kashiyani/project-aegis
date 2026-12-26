@@ -36,12 +36,12 @@
     "lstm_accuracy": 0.5755
   },
   "ICICIBANK.NS": {
-    "rf_weight": 0.2564,
-    "xgb_weight": 0.2601,
-    "lstm_weight": 0.2412,
-    "intraday_weight": 0.2422,
+    "rf_weight": 0.2578,
+    "xgb_weight": 0.2559,
+    "lstm_weight": 0.2426,
+    "intraday_weight": 0.2436,
     "rf_accuracy": 0.5292,
-    "xgb_accuracy": 0.537,
+    "xgb_accuracy": 0.5253,
     "lstm_accuracy": 0.498
   },
   "NTPC.NS": {
@@ -81,12 +81,12 @@
     "lstm_accuracy": 0.5714
   },
   "TCS.NS": {
-    "rf_weight": 0.2445,
-    "xgb_weight": 0.2228,
-    "lstm_weight": 0.2793,
-    "intraday_weight": 0.2534,
+    "rf_weight": 0.2436,
+    "xgb_weight": 0.2259,
+    "lstm_weight": 0.2782,
+    "intraday_weight": 0.2524,
     "rf_accuracy": 0.4825,
-    "xgb_accuracy": 0.4397,
+    "xgb_accuracy": 0.4475,
     "lstm_accuracy": 0.551
   }
 }

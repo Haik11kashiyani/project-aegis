@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 17:41",
+  "generated_at": "2026-12-26 11:18",
   "model_health": "DEGRADED",
   "trading_allowed": true,
   "unhealthy_reasons": [
@@ -16,7 +16,7 @@
     "best_stocks": [],
     "worst_stocks": [],
     "optimal_confidence": 0.65,
-    "analysis_date": "2026-12-25 17:37"
+    "analysis_date": "2026-12-26 11:15"
   },
   "risk_params": {
     "recommended_atr_stop": 1.5,
@@ -64,12 +64,12 @@
       "lstm_accuracy": 0.5755
     },
     "ICICIBANK.NS": {
-      "rf_weight": 0.2564,
-      "xgb_weight": 0.2601,
-      "lstm_weight": 0.2412,
-      "intraday_weight": 0.2422,
+      "rf_weight": 0.2578,
+      "xgb_weight": 0.2559,
+      "lstm_weight": 0.2426,
+      "intraday_weight": 0.2436,
       "rf_accuracy": 0.5292,
-      "xgb_accuracy": 0.537,
+      "xgb_accuracy": 0.5253,
       "lstm_accuracy": 0.498
     },
     "NTPC.NS": {
@@ -109,23 +109,23 @@
       "lstm_accuracy": 0.5714
     },
     "TCS.NS": {
-      "rf_weight": 0.2445,
-      "xgb_weight": 0.2228,
-      "lstm_weight": 0.2793,
-      "intraday_weight": 0.2534,
+      "rf_weight": 0.2436,
+      "xgb_weight": 0.2259,
+      "lstm_weight": 0.2782,
+      "intraday_weight": 0.2524,
       "rf_accuracy": 0.4825,
-      "xgb_accuracy": 0.4397,
+      "xgb_accuracy": 0.4475,
       "lstm_accuracy": 0.551
     }
   },
   "market_regimes": {
     "NIFTY50": "TRENDING_UP",
-    "TATASTEEL.NS": "TRENDING_UP",
+    "TATASTEEL.NS": "TRENDING_DOWN",
     "SBIN.NS": "TRENDING_UP",
     "RELIANCE.NS": "RANGING",
     "HDFCBANK.NS": "TRENDING_UP",
-    "ICICIBANK.NS": "RANGING",
-    "NTPC.NS": "TRENDING_UP",
+    "ICICIBANK.NS": "TRENDING_UP",
+    "NTPC.NS": "RANGING",
     "POWERGRID.NS": "RANGING",
     "COALINDIA.NS": "RANGING",
     "INFY.NS": "TRENDING_UP",
@@ -239,14 +239,14 @@
     {
       "symbol": "TCS.NS",
       "rf_brier_score": 0.2902,
-      "xgb_brier_score": 0.4045,
+      "xgb_brier_score": 0.4078,
       "rf_calibration_error": 0.1724,
-      "xgb_calibration_error": 0.2007,
+      "xgb_calibration_error": 0.3226,
       "rf_reliable": true,
-      "xgb_reliable": true,
+      "xgb_reliable": false,
       "xgb_weight_penalty": 0.5,
       "rf_ece": 0.1724,
-      "xgb_ece": 0.2007
+      "xgb_ece": 0.3226
     }
   ],
   "tuned_params": [
@@ -337,7 +337,7 @@
         "max_depth": 10,
         "min_samples_split": 50
       },
-      "rf_precision": 0.5062,
+      "rf_precision": 0.5084,
       "xgb_params": {
         "n_estimators": 150,
         "max_depth": 4,
@@ -408,30 +408,30 @@
         "learning_rate": 0.03,
         "subsample": 0.7
       },
-      "xgb_precision": 0.5086
+      "xgb_precision": 0.503
     }
   ],
   "voter_accuracy": {
     "voter_stats": {},
     "recommended_weights": {},
     "total_decisions_analysed": 0,
-    "analysis_date": "2026-12-25 17:41"
+    "analysis_date": "2026-12-26 11:18"
   },
   "confidence_decay": {
     "decay_applied": false,
     "voter_states": {},
     "retrain_flags": [],
     "weight_changes": {},
-    "analysis_date": "2026-12-25 17:41"
+    "analysis_date": "2026-12-26 11:18"
   },
   "youtube_mood": {
-    "overall_mood": 0.0,
+    "overall_mood": -0.14285714285714285,
     "stock_mentions": {},
     "trending_topics": [
+      "\ud83c\udf89\u2728\u00a0Celebrate the New Year with exciting offers!\u2728\ud83c\udf89 | CA Rachana Ranade | #shorts",
       "1 in 5 Demat Accounts in India Are on This App: Key Things to Know | CA Rachana Ranade | #shorts",
       "Ready to Move in OR Under construction Property? Which is Better? | CA Rachana Ranade",
       "What's going on in Pharma & Healthcare Sector? | CA Rachana Ranade | #shorts",
-      "What's going on in Pharma & Healthcare Sector? | CA Rachana Ranade",
       "Market outlook for 2027 (best investments!)"
     ],
     "channel_consensus": "mixed",
@@ -481,21 +481,21 @@
         "SP500": 0.7114001711992785,
         "DowJones": 0.8635363422288199,
         "NASDAQ": 0.6320256502857471,
-        "Nikkei": 0.6956564285388438,
+        "Nikkei": -0.6109860196912655,
         "HangSeng": 0.4599551498992857,
         "BrentCrude": 0.16547327452176996,
         "Gold": 0.776539345528265,
         "USDINR": 0.08723980074123838
       },
-      "score": 0.2939884228886844
+      "score": 0.1633241780656734
     },
     "vix_analysis": {
       "value": 12.65999984741211,
       "classification": "Low volatility (safe)",
       "trend": "falling"
     },
-    "market_mood_score": 0.31759536915547376,
+    "market_mood_score": 0.2653296712262694,
     "earnings_calendar": [],
-    "timestamp": "2026-12-25T23:07:56.779998+05:30"
+    "timestamp": "2026-12-26T16:45:13.298161+05:30"
   }
 }
