@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T15:57:02.500011+05:30",
+  "timestamp": "2026-12-28T16:52:31.558480+05:30",
   "symbols": [
     "TATASTEEL.NS",
     "SBIN.NS",
@@ -17,16 +17,16 @@
     "RELIANCE.NS": 5000.0
   },
   "volatilities": {
-    "TATASTEEL.NS": 0.2988,
-    "SBIN.NS": 0.2483,
-    "RELIANCE.NS": 0.3067
+    "TATASTEEL.NS": 0.2986,
+    "SBIN.NS": 0.2439,
+    "RELIANCE.NS": 0.3028
   },
   "risk_contributions": {
-    "TATASTEEL.NS": 0.35,
-    "SBIN.NS": 0.2908,
-    "RELIANCE.NS": 0.3592
+    "TATASTEEL.NS": 0.3533,
+    "SBIN.NS": 0.2885,
+    "RELIANCE.NS": 0.3582
   },
-  "parity_score": 91.49,
-  "total_portfolio_vol": 0.2846,
+  "parity_score": 91.03,
+  "total_portfolio_vol": 0.2818,
   "summary": "Risk Parity: 3 stocks. Parity score: 91/100. Highest weight: TATASTEEL (33.3%). Lowest weight: RELIANCE (33.3%)."
 }
