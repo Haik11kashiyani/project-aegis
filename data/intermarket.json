@@ -1,57 +1,57 @@
 {
-  "exposure_multiplier": 0.85,
+  "exposure_multiplier": 1.0,
   "reasons": [
-    "USD/INR rising (z=+1.9) \u2192 FII outflow pressure"
+    "Macro conditions neutral \u2014 no adjustment"
   ],
-  "macro_bias": "RISK_OFF",
+  "macro_bias": "NEUTRAL",
   "instruments": {
     "gold": {
       "signal": "NEUTRAL",
-      "z": 0.047,
-      "change_5d": -0.89,
-      "change_20d": -1.7,
-      "price": 3603.6
+      "z": 0.002,
+      "change_5d": -1.33,
+      "change_20d": -1.89,
+      "price": 3559.3
     },
     "usdinr": {
-      "signal": "STRONG_UP",
-      "z": 1.881,
-      "change_5d": 1.38,
-      "change_20d": 0.63,
-      "price": 93.57
+      "signal": "NEUTRAL",
+      "z": 0.382,
+      "change_5d": 1.41,
+      "change_20d": 1.52,
+      "price": 93.68
     },
     "crude": {
-      "signal": "NEUTRAL",
-      "z": 0.467,
-      "change_5d": -1.51,
-      "change_20d": -2.06,
-      "price": 80.7
+      "signal": "DOWN",
+      "z": -0.758,
+      "change_5d": -8.43,
+      "change_20d": -10.62,
+      "price": 77.23
     },
     "us10y": {
-      "signal": "NEUTRAL",
-      "z": -0.024,
-      "change_5d": 1.14,
-      "change_20d": 2.03,
-      "price": 5.04
+      "signal": "UP",
+      "z": 0.501,
+      "change_5d": 1.08,
+      "change_20d": 2.86,
+      "price": 5.06
     },
     "nifty": {
       "signal": "DOWN",
-      "z": -0.543,
-      "change_5d": -1.13,
-      "change_20d": -3.35,
-      "price": 25274.85
+      "z": -1.056,
+      "change_5d": -1.52,
+      "change_20d": -3.15,
+      "price": 25078.65
     }
   },
   "correlations": {
-    "gold_vs_usdinr": 0.145,
+    "gold_vs_usdinr": 0.118,
     "gold_vs_us10y": 0.144,
-    "gold_vs_nifty": -0.005,
-    "crude_vs_gold": -0.379,
-    "crude_vs_usdinr": -0.058,
-    "crude_vs_us10y": 0.165,
-    "crude_vs_nifty": -0.11,
-    "us10y_vs_usdinr": 0.115,
-    "nifty_vs_usdinr": -0.019,
-    "nifty_vs_us10y": -0.314
+    "gold_vs_nifty": -0.006,
+    "crude_vs_gold": -0.376,
+    "crude_vs_usdinr": -0.069,
+    "crude_vs_us10y": 0.162,
+    "crude_vs_nifty": -0.106,
+    "us10y_vs_usdinr": 0.135,
+    "nifty_vs_usdinr": -0.046,
+    "nifty_vs_us10y": -0.313
   },
-  "timestamp": "2026-12-29T16:24:19.290694+05:30"
+  "timestamp": "2026-12-30T16:13:24.576867+05:30"
 }
