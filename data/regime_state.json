@@ -1,8 +1,7 @@
 {
-  "regime": "BEAR",
-  "confidence": 0.6435,
+  "regime": "BULL",
+  "confidence": 0.8622,
   "regime_history": [
-    "BEAR",
     "BULL",
     "BULL",
     "BEAR",
@@ -61,22 +60,23 @@
     "BEAR",
     "BULL",
     "BEAR",
-    "BEAR"
+    "BEAR",
+    "BULL"
   ],
-  "personality_override": "CONSERVATIVE",
-  "sizing_multiplier": 0.5,
+  "personality_override": "AGGRESSIVE",
+  "sizing_multiplier": 1.3,
   "state_probs": {
-    "BEAR": 0.6435,
-    "SIDEWAYS": 0.2383,
-    "BULL": 0.1182
+    "BEAR": 0.1034,
+    "SIDEWAYS": 0.0345,
+    "BULL": 0.8622
   },
   "state_means": {
-    "BEAR": -0.7913,
-    "SIDEWAYS": -0.0795,
-    "BULL": 0.6783
+    "BEAR": -0.7944,
+    "SIDEWAYS": -0.0769,
+    "BULL": 0.6927
   },
   "transition_active": true,
   "lookback_days": 252,
   "observations": 250,
-  "timestamp": "2026-12-30 10:43:19 UTC"
+  "timestamp": "2026-12-31 10:47:51 UTC"
 }
