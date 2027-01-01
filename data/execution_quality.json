@@ -1,8 +1,8 @@
 {
   "trades_analysed": 6,
   "avg_timing_score": 0.0,
-  "avg_slippage_bps": 748.65,
-  "total_slippage_cost": 926.94,
+  "avg_slippage_bps": 732.49,
+  "total_slippage_cost": 899.04,
   "overall_grade": "D",
   "grade_distribution": {
     "A": 0,
@@ -22,10 +22,10 @@
       "entry_time": "11:01",
       "day_low": 2446.3,
       "day_high": 2518.3,
-      "vwap_estimate": 2482.34,
+      "vwap_estimate": 2487.84,
       "timing_score": 0,
-      "slippage_bps": 543.28,
-      "slippage_rupees": 142.19,
+      "slippage_bps": 519.97,
+      "slippage_rupees": 136.09,
       "grade": "F"
     },
     {
@@ -34,10 +34,10 @@
       "entry_time": "11:07",
       "day_low": 2446.3,
       "day_high": 2518.3,
-      "vwap_estimate": 2482.34,
+      "vwap_estimate": 2487.84,
       "timing_score": 0,
-      "slippage_bps": 532.8,
-      "slippage_rupees": 139.31,
+      "slippage_bps": 509.52,
+      "slippage_rupees": 133.22,
       "grade": "F"
     },
     {
@@ -46,10 +46,10 @@
       "entry_time": "11:10",
       "day_low": 2446.3,
       "day_high": 2518.3,
-      "vwap_estimate": 2482.34,
+      "vwap_estimate": 2487.84,
       "timing_score": 0,
-      "slippage_bps": 525.95,
-      "slippage_rupees": 137.43,
+      "slippage_bps": 502.69,
+      "slippage_rupees": 131.35,
       "grade": "F"
     },
     {
@@ -58,10 +58,10 @@
       "entry_time": "11:12",
       "day_low": 2446.3,
       "day_high": 2518.3,
-      "vwap_estimate": 2482.34,
+      "vwap_estimate": 2487.84,
       "timing_score": 0,
-      "slippage_bps": 521.12,
-      "slippage_rupees": 136.1,
+      "slippage_bps": 497.86,
+      "slippage_rupees": 130.03,
       "grade": "F"
     },
     {
@@ -70,24 +70,24 @@
       "entry_time": "11:17",
       "day_low": 2446.3,
       "day_high": 2518.3,
-      "vwap_estimate": 2482.34,
+      "vwap_estimate": 2487.84,
       "timing_score": 0,
-      "slippage_bps": 505.01,
-      "slippage_rupees": 131.69,
+      "slippage_bps": 481.79,
+      "slippage_rupees": 125.64,
       "grade": "F"
     },
     {
       "symbol": "INFY.NS",
       "entry_price": 1288.9000244140625,
       "entry_time": "11:22",
-      "day_low": 1077.1,
-      "day_high": 1109.2,
-      "vwap_estimate": 1086.42,
+      "day_low": 1072.6,
+      "day_high": 1104.0,
+      "vwap_estimate": 1084.65,
       "timing_score": 0,
-      "slippage_bps": 1863.74,
-      "slippage_rupees": 240.22,
+      "slippage_bps": 1883.11,
+      "slippage_rupees": 242.71,
       "grade": "F"
     }
   ],
-  "timestamp": "2026-12-31 16:17:58 IST"
+  "timestamp": "2027-01-01 16:32:30 IST"
 }
